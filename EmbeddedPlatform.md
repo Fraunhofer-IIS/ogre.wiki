@@ -13,8 +13,8 @@ package you find a README with instructions, a "hello world" example and a "chro
 
 * install qemu-arm-static and schroot: <br>
  `sudo apt-get install qemu-arm-static schroot`
-* download arm_package and kontron_image <br>
- TODO Add link
+* download the latest version of arm_package and kontron_image <br>
+ https://github.com/Fraunhofer-IIS/ogre/releases
 - unpack the arm-package: <br>
 `tar -xvf goose-arm-package-$(VERSION)-Linux.tar.gz`
 - change to ARM rootfs: <br>

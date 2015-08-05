@@ -9,11 +9,13 @@ package you find a README with instructions, a "hello world" example and a "chro
  `sudo apt-get install qemu-arm-static schroot`
 * download the latest version of arm_package and kontron_image <br>
  https://github.com/Fraunhofer-IIS/ogre/releases
-- unpack the arm-package: <br>
+* the md5sum should be checked: <br>
+ `md5sum -c checksum.md5`
+* unpack the arm-package: <br>
 `tar -xvf goose-arm-package-$(VERSION)-Linux.tar.gz`
-- change to ARM rootfs: <br>
+* change to ARM rootfs: <br>
 `img_path=/PATH/TO/KONTRON-IMAGE goose-arm-package-$(VERSION)-Linux/bin/goose-chroot.sh`
-- build and execute the hello world program for ARM (included in arm_package): <br>
+* build and execute the hello world program for ARM (included in arm_package): <br>
 `cd /PATH/TO/EXAMPLE`<br>
 `make`<br>
 `./hello_world`

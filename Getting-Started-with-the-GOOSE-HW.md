@@ -4,3 +4,8 @@
 4. Check the ethernet cable with ifconfig 
 5. Check if the light is enable on the frontend 
 6. Connect it with the serial port Picocom 
+7. SW commands:
+
+ `read_samples_rec`
+
+ `tst_fft_acq`

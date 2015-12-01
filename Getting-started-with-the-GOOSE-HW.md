@@ -1,6 +1,6 @@
 **To start with this GOOSE board follow the commands below:**
 
-1. Provide power to the X100 Main Power Plug in GOOSE Board via power cable of 12V to start.  
+1. Provide power to the Main Power Plug in GOOSE Board.(It is a floppy drive power cable similar to a standard pc power supply in the colour white).   
 2. Check if the 4 LED lights are on the FPGA Board gets enable after the power is on , V400, V401, v402, V407.
 2. Connect the pysical cable connections, HDMI cable, keyboard and LAN cable.
 3. Check the LAN connection is enables with ifconfig 

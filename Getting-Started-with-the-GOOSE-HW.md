@@ -10,4 +10,4 @@
 
  `tst_fft_acq`
 
- Receiver SW command `taskset -c 1 ogre_consol`
+ Receiver SW command `taskset -c 1 ogre_console`

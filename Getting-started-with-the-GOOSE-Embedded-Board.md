@@ -1,13 +1,33 @@
+**Setup and test GOOSE single board computer (SBC)**
+
+1. Connect a keyboard via USB 2.0 (x300), a monitor via HDMI (x1003) and a network cable (x600).
+1. Provide power to the main power plug in GOOSE board (x100).
+ * Connector: Floppy drive power cable on a standard PC power supply
+ * Voltage: 12V DC
+1. After boot, a promt is shown on the connected monitor: `(goose-arm-rootfs-build)root@goose:~# _`
+1. If you want to modify the keyboard layout type `dpkg-reconfigure keyboard-configuration` and select the desired layout. The default layout is German.
+1. Network configuration:
+ * Get the MAC address with `ifconfig`.
+ * Add the MAC address and hostname to your DNS server configuration (not on the SBC).
+ * Set the desired hostname in the `/etc/hostname` file. The default hostname is _goose_. Available editors are `vim` and `nano`
+ * Reboot the SBC: `reboot`
+1. Now, you can connect from another PC to the SBC via SSH: `ssh root@HOSTNAME`. The default password is _root_. It can be changed with the command `passwd`.
+1. Check if the FPGA is programmed:
+
+ ```
+(goose-arm-rootfs-build)root@goose:~# lspci
+(goose-arm-rootfs-build)root@goose:~# ls -l /dev | grep fhgpcie
+(goose-arm-rootfs-build)root@goose:~# print_hw_version
+ ```
+8. temp
+
+
+
+
 **To start with this GOOSE board follow the commands below:**
 
-1. Provide power to the Main Power Plug in GOOSE Board.(It is a floppy drive power cable similar to a standard pc power supply in the colour white).   
-2. Check if the 4 LED (V400, V401, v402, V407) lights are blinking on the FPGA Board.They are enabled after the power is on.
-2. Connect the pysical cable connections: HDMI cable, keyboard and LAN cable.
-3. Check the LAN connection is enabled with ifconfig 
-5. The screen should be enabled when connecting the HDMI cable and keyboard must work.
-6. Now to access the gooseSW, call the following commands:
-  `ssh goose` with paswd `root`
-7. Run the following receiver sw commands to check if the acquisition and tracking works
+1. Check if the 4 LED (V400, V401, v402, V407) lights are blinking on the FPGA Board.They are enabled after the power is on.
+1. Run the following receiver sw commands to check if the acquisition and tracking works
 
 
  `read_samples_rec`  #To read the samples from the frontend

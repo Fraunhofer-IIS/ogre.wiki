@@ -12,22 +12,37 @@
  * Set the desired hostname in the `/etc/hostname` file. The default hostname is _goose_. Available editors are `vim` and `nano`
  * Reboot the SBC: `reboot`
 1. Now, you can connect from another PC to the SBC via SSH: `ssh root@HOSTNAME`. The default password is _root_. It can be changed with the command `passwd`.
-1. Check if the FPGA is programmed:
+1. Check if the FPGA PCIe device is detected. If not reboot.
 
  ```
 (goose-arm-rootfs-build)root@goose:~# lspci
-(goose-arm-rootfs-build)root@goose:~# ls -l /dev | grep fhgpcie
-(goose-arm-rootfs-build)root@goose:~# print_hw_version
+00:00.0 PCI bridge: Device 16c3:abcd (rev 01)
+01:00.0 Non-VGA unclassified device: Xilinx Corporation Device 7024
+```
+1. Check if the symlink to the registers is created. If not call `initctl start fhgpcie`
+
  ```
-8. temp
+(goose-arm-rootfs-build)root@goose:~# ls -l /dev | grep fhgpcie
+lrwxrwxrwx 1 root dialout       43 Jan  1  1970 fhgpcie -> /sys/bus/pci/devices/0000:01:00.0/resource0
+ ```
+1. Informations about the FPGA design can be shown with `print_hw_version`
+
+ ```
+(goose-arm-rootfs-build)root@goose:~# print_hw_version
+timestamp: 2015-11-29 14:55:04
+git revision: FACCB604
+proj id: 46EB
+jenkins build: 337
+ ```
+1. Enable/disable antenna power. It is disabled by default.
+
+```
+antenna_power_on
+antenna_power_off
+```
 
 
 
-
-**To start with this GOOSE board follow the commands below:**
-
-1. Check if the 4 LED (V400, V401, v402, V407) lights are blinking on the FPGA Board.They are enabled after the power is on.
-1. Run the following receiver sw commands to check if the acquisition and tracking works
 
 
  `read_samples_rec`  #To read the samples from the frontend

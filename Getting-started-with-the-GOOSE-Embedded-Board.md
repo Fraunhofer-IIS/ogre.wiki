@@ -1,7 +1,9 @@
 **Setup and test GOOSE single board computer (SBC)**
 
-1. Connect a keyboard via USB 2.0 (x300), a monitor via HDMI (x1003) and a network cable (x600).
-1. Provide power to the main power plug in GOOSE board (x100).
+![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/gcbb.png)
+
+1. Connect a keyboard via USB 2.0 (15), a monitor via HDMI (31) and a network cable (9).
+1. Provide power to the main power plug in GOOSE board (8).
  * Connector: Floppy drive power cable on a standard PC power supply
  * Voltage: 12V DC
 1. After boot, a promt is shown on the connected monitor: `(goose-arm-rootfs-build)root@goose:~# _`

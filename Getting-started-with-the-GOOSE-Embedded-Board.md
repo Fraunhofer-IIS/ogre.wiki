@@ -18,7 +18,7 @@
 (goose-arm-rootfs-build)root@goose:~# lspci
 00:00.0 PCI bridge: Device 16c3:abcd (rev 01)
 01:00.0 Non-VGA unclassified device: Xilinx Corporation Device 7024
-```
+ ```
 1. Check if the symlink to the registers is created. If not call `initctl start fhgpcie`
 
  ```
@@ -36,17 +36,92 @@ jenkins build: 337
  ```
 1. Enable/disable antenna power. It is disabled by default.
 
-```
+ ```
 antenna_power_on
 antenna_power_off
-```
+ ```
+1. Check the gain of the front-end with `read_sample_rec`. If it shows no Gaussian distribution, press the reset button on the front-end board (S400). With the _-s_ option the signal can be selected.
 
+ ```
+(goose-arm-rootfs-build)root@goose:~# read_sample_rec -s E1
+sh: 1: /usr/bin/lsof: not found
+finished
+-8|o
+-7|o
+-6|o
+-5|o
+-4|--o
+-3|--------------o
+-2|--------------------------------------------o
+-1|-------------------------------------------------------------------------------o
+ 0|-----------------------------------------------------------------------------o
+ 1|------------------------------------------o
+ 2|-------------o
+ 3|-o
+ 4|o
+ 5|o
+ 6|o
+ 7|o
+ ```
+ ```
+(goose-arm-rootfs-build)root@goose:~# read_sample_rec -s E5
+sh: 1: /usr/bin/lsof: not found
+finished
+-8|o
+-7|o
+-6|o
+-5|o
+-4|--o
+-3|---------------o
+-2|---------------------------------------------o
+-1|-------------------------------------------------------------------------------o
+ 0|------------------------------------------------------------------------------o
+ 1|-------------------------------------------o
+ 2|-------------o
+ 3|--o
+ 4|o
+ 5|o
+ 6|o
+ 7|o
+ ```
+1. Test the acquisition with `tst_fft_acq`. GPS 1-32, SBAS 120, 124, 126, Galileo 1-50.
 
+ ```
+(goose-arm-rootfs-build)root@goose:~# tst_fft_acq 
+sh: 1: /usr/bin/lsof: not found
+Acquisition of GPS PRN 1:
+                Coarse          Medium          Fine
+Success:        1               0               0
+Doppler:        1500
+Code offset:    628.136
+PNR:            45
+Runtime (ms):   221             0               0
 
+Acquisition of GPS PRN 2:
+                Coarse          Medium          Fine
+Success:        0               0               0
+Doppler:
+Code offset:
+PNR:
+Runtime (ms):   221             985             445
 
+Acquisition of GPS PRN 3:
+                Coarse          Medium          Fine
+Success:        1               0               0
+Doppler:        3000
+Code offset:    577.935
+PNR:            40
+Runtime (ms):   221             0               0
+...
+ ```
+1. The receiver program is called `ogre_console`. CPU core 1 is reserved for GNSS applications. To bind a process to this core, use `taskset`. The receiver program streams the measurement data to TCP port _8000_.
 
- `read_samples_rec`  #To read the samples from the frontend
+ ```
+taskset -c 1 ogre_console
+ ```
+1. You can get the data of the receiver on each PC in the local network. On linux machines you can use netcat:
 
- `tst_fft_acq`       #Test the acquisition works
-
- `taskset -c 1 ogre_console` 
+ ```
+nc <HOSTNAME> 8000
+ ```
+1. The output format of the receiver is OGRP. See https://github.com/Fraunhofer-IIS/ogrp.

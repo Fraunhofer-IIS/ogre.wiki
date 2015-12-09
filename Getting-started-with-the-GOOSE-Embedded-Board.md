@@ -6,7 +6,11 @@
 1. Provide power to the main power plug in GOOSE board (8).
  * Connector: Floppy drive power cable on a standard PC power supply
  * Voltage: 12V DC
-1. After boot, a promt is shown on the connected monitor: `(goose-arm-rootfs-build)root@goose:~# _`
+1. After boot, a promt is shown on the connected monitor:
+
+ ```
+(goose-arm-rootfs-build)root@goose:~# _
+ ```
 1. If you want to modify the keyboard layout type `dpkg-reconfigure keyboard-configuration` and select the desired layout. The default layout is German.
 1. Network configuration:
  * Get the MAC address with `ifconfig`.

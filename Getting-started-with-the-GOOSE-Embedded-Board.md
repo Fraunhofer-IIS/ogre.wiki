@@ -40,7 +40,7 @@ git revision: FACCB604
 proj id: 46EB
 jenkins build: 337
  ```
-1. Enable/disable antenna power. It is disabled by default.
+1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default.
 
  ```
 antenna_power_on

@@ -40,7 +40,8 @@ git revision: FACCB604
 proj id: 46EB
 jenkins build: 337
  ```
-1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default.
+1. Check if the lock LED on the front-end board (V400) is on. If not press the reset button on the front-end board (S400).
+1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default. Overcurrent is indicated by the LED on the front-end board (V603).
 
  ```
 antenna_power_on

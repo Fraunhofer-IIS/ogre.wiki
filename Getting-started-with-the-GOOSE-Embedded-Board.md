@@ -2,6 +2,43 @@
 
 ![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/gcbb.png)
 
+Label # | Schematic # | Unit               | Comment 
+------- | ----------- | ------------------ | ---------------------------------
+1       | X1004       | SBC UARTs          |
+2       | X301        | USB 2.0            | Hub USB 2
+3       | X1000       | CAN 1,2            | Controller SN65HVD232DR
+4       | X1002       | GPIOs              | I2C to GPIO
+5       | X1001       | SPI of SBC         |
+6       | X400        | JTAG FPGA          |
+7       | X300        | USB 2.0            | Top: SBC_USB1; Bot: Hub USB 1
+8       | X100        | Main Power Plug    |
+9       | X601        | Ethernet           |
+10      | X101        | Power Supplies     | +5V (up to 1A), +3.3V (up to 1A)
+11      | X1005       | UART               | Cypress FX3
+12      | X201        | EEPROM disable     | Cypress FX3
+13      | X600        | RFFE Interface     | Samtec QSH-060-01-L-D-A-K
+14      | X900        | SBC Interface      | MM70-314-310B1-2-R300
+15      | X300        | USB 3.0            |
+16      | S700        | FPGA Mode Pins     |
+17      | V400        | LED                | FPGA Done
+18      | V401        | LED                | I2C GPIO 03
+19      | V402        | LED                | FPGA LED 00
+20      | V407        | LED                | FPGA LED 00
+21      | S401        | Push Button        | FPGA Aux Reset Llow active
+22      | S500        | Push Button        | SBC Reset low active
+23      | S501        | Push Button        | SBC Power Button
+24      | S400        | Push Button        | FPGA configuration Reset
+25      | V101        | LED                | Main Power ON
+26      | V102        | LED                | SBC Power ON
+27      | V104        | LED                | Power +3.3V ON
+28      | V105        | LED                | Power +5.0V ON
+29      | X500        | SD Card Slot       |
+30      | X302        | USB 2.0            | SBC USB 0
+31      | X1003       | HDMI               |
+32      | R116        | CARRIER_PWR_ON     | 0 Ohm Resistor
+33      | R501        | Boot select of SBC | Resistors R500, R501 and R502
+
+
 1. Connect a keyboard via USB 2.0 (15), a monitor via HDMI (31) and a network cable (9).
 1. Provide power to the main power plug in GOOSE board (8).
  * Connector: Floppy drive power cable on a standard PC power supply

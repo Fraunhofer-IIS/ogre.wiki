@@ -43,6 +43,7 @@ Label # | Schematic # | Unit               | Comment
 1. Provide power to the main power plug in GOOSE board (8).
  * Connector: Floppy drive power cable on a standard PC power supply
  * Voltage: 12V DC
+ * To use a standard PC power supply without mainboard, connect the ATX pin PC_ON (power on) to ground (see https://en.wikipedia.org/wiki/ATX)
 1. After boot, a promt is shown on the connected monitor:
 
  ```

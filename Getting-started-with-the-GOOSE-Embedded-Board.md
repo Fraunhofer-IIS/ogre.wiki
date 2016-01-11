@@ -18,7 +18,7 @@ Label # | Schematic # | Unit               | Comment
 12      | X201        | EEPROM disable     | Cypress FX3
 13      | X600        | RFFE Interface     | Samtec QSH-060-01-L-D-A-K
 14      | X900        | SBC Interface      | MM70-314-310B1-2-R300
-15      | X300        | USB 3.0            |
+15      | X200        | USB 3.0            |
 16      | S700        | FPGA Mode Pins     |
 17      | V400        | LED                | FPGA Done
 18      | V401        | LED                | I2C GPIO 03

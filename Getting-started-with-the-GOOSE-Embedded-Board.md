@@ -169,3 +169,6 @@ taskset -c 1 ogre_console
 nc <HOSTNAME> 8000
  ```
 1. The output format of the receiver is OGRP. See https://github.com/Fraunhofer-IIS/ogrp.
+1. The SBC has two serial connectors (RS232; Baudrate 115200 bps). Access on SBC: ```/dev/ttymxc0``` and ```/dev/ttymxc3```. Schematic (X1004):
+
+![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_rs232.png)

@@ -1,0 +1,61 @@
+**Supported Operating Systems:**
+
+* Ubuntu 14.04 LTS (trusty)
+
+**Setup the GOOSE PC platform**
+
+1. Unmount the GOOSE LNA board with antenna and disconnect the MMCX cable
+
+1. Replace the Single Board Computer (SBC) by the delivered riser card and connect the MMCX cable
+
+1. Connect the prepared setup to a free PCIexpress slot of the PC
+
+1. Connect an antenna to the SMA connector (backplane riser card)
+
+1. Download the GOOSE Debian package for x86/64: https://github.com/Fraunhofer-IIS/ogre/releases
+
+1. Install the package on the PC: ```sudo dpkg -i PACKAGE_NAME```
+
+1. Informations about the FPGA design can be shown with `print_hw_version`
+
+ ```
+user@goose-pc:~# print_hw_version
+timestamp: 2015-11-29 14:55:04
+git revision: FACCB604
+proj id: 46EB
+jenkins build: 337
+ ```
+
+1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default. Overcurrent is indicated by the LED on the front-end board (V603).
+
+ ```
+antenna_power_on
+antenna_power_off
+ ```
+
+1. Check the gain of the front-end with `read_sample_rec`. If it shows no Gaussian distribution, press the reset button on the front-end board (S400). With the _-s_ option the signal can be selected.
+
+ ```
+user@goose-pc:~# read_sample_rec -s E1
+finished
+-8|o
+-7|o
+-6|o
+-5|o
+-4|--o
+-3|--------------o
+-2|--------------------------------------------o
+-1|-------------------------------------------------------------------------------o
+ 0|-----------------------------------------------------------------------------o
+ 1|------------------------------------------o
+ 2|-------------o
+ 3|-o
+ 4|o
+ 5|o
+ 6|o
+ 7|o
+ ```
+
+1. The receiver program is called `ogre_console`. The receiver program streams the measurement data to STDOUT.
+
+1. The output format of the receiver is OGRP. See https://github.com/Fraunhofer-IIS/ogrp.

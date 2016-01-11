@@ -1,22 +1,22 @@
 **Setup and test GOOSE single board computer (SBC)**
 
-![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/gcbb.png)
+![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/gcbb_v2.png)
 
 Label # | Schematic # | Unit               | Comment 
 ------- | ----------- | ------------------ | ---------------------------------
 1       | X1004       | SBC UARTs          |
-2       | X301        | USB 2.0            | Hub USB 2
-3       | X1000       | CAN 1,2            | Controller SN65HVD232DR
+2       | N/A        | USB 2.0            | Hub USB 2
+3       | X1006       | CAN 1,2            | Controller SN65HVD232DR
 4       | X1002       | GPIOs              | I2C to GPIO
 5       | X1001       | SPI of SBC         |
 6       | X400        | JTAG FPGA          |
 7       | X300        | USB 2.0            | Top: SBC_USB1; Bot: Hub USB 1
 8       | X100        | Main Power Plug    |
-9       | X601        | Ethernet           |
+9       | X600        | Ethernet           |
 10      | X101        | Power Supplies     | +5V (up to 1A), +3.3V (up to 1A)
 11      | X1005       | UART               | Cypress FX3
 12      | X201        | EEPROM disable     | Cypress FX3
-13      | X600        | RFFE Interface     | Samtec QSH-060-01-L-D-A-K
+13      | X601        | RFFE Interface     | Samtec QSH-060-01-L-D-A-K
 14      | X900        | SBC Interface      | MM70-314-310B1-2-R300
 15      | X200        | USB 3.0            |
 16      | S700        | FPGA Mode Pins     |

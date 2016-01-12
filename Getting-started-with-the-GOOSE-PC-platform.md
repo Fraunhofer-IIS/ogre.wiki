@@ -16,6 +16,34 @@
 
 1. Install the package on the PC: ```sudo dpkg -i PACKAGE_NAME```
 
+1. Create an upstart script ```/etc/init/fhgpcie.conf``` with the following content:
+
+```
+start on runlevel [2345]
+
+script
+    SYMLINK=/dev/fhgpcie
+    OWNER_GROUP=root:dialout
+    MOD=770
+    rm -f $SYMLINK
+    for device_path in $(ls -1d /sys/bus/pci/devices/*) ; do
+        VENDOR=$(cat $device_path/vendor)
+        DEVICE=$(cat $device_path/device)
+        if [ "$VENDOR" = "0x10ee" ] && [ "$DEVICE" = "0x7024" ] ; then
+            RESOURCE=$device_path/resource0
+            chown $OWNER_GROUP $RESOURCE
+            chmod $MOD $RESOURCE
+            ln -s $RESOURCE $SYMLINK
+            chown -h $OWNER_GROUP $SYMLINK
+            chmod $MOD $SYMLINK
+            break
+        fi  
+    done
+end script
+```
+
+1. Reboot
+
 1. Informations about the FPGA design can be shown with `print_hw_version`
 
  ```

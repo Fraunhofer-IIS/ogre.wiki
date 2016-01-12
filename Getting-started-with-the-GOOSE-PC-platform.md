@@ -44,7 +44,7 @@ end script
 
 1. Reboot
 
-1. Download ```fhgpcie_console``` (https://github.com/Fraunhofer-IIS/ogre/releases) and copy to ```/usr/local/bin```.
+1. Download and unpack ```fhgpcie_console``` (https://github.com/Fraunhofer-IIS/ogre/releases). Copy to ```/usr/local/bin```.
 
 1. Informations about the FPGA design can be shown with `print_hw_version`
 

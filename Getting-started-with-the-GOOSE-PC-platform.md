@@ -18,7 +18,7 @@
 
 1. Create an upstart script ```/etc/init/fhgpcie.conf``` with the following content:
 
-```
+ ```
 start on runlevel [2345]
 
 script
@@ -40,9 +40,11 @@ script
         fi  
     done
 end script
-```
+ ```
 
 1. Reboot
+
+1. Download ```fhgpcie_console``` (https://github.com/Fraunhofer-IIS/ogre/releases) and copy to ```/usr/local/bin```.
 
 1. Informations about the FPGA design can be shown with `print_hw_version`
 

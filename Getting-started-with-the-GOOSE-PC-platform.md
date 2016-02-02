@@ -46,44 +46,11 @@ end script
 
 1. Download and unpack ```fhgpcie_console``` (https://github.com/Fraunhofer-IIS/ogre/releases). Copy to ```/usr/local/bin```.
 
-1. Informations about the FPGA design can be shown with `print_hw_version`
-
- ```
-user@goose-pc:~# print_hw_version
-timestamp: 2015-11-29 14:55:04
-git revision: FACCB604
-proj id: 46EB
-jenkins build: 337
- ```
-
 1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default. Overcurrent is indicated by the LED on the front-end board (V603).
 
  ```
 antenna_power_on
 antenna_power_off
- ```
-
-1. Check the gain of the front-end with `read_sample_rec`. If it shows no Gaussian distribution, press the reset button on the front-end board (S400). With the _-s_ option the signal can be selected.
-
- ```
-user@goose-pc:~# read_sample_rec -s E1
-finished
--8|o
--7|o
--6|o
--5|o
--4|--o
--3|--------------o
--2|--------------------------------------------o
--1|-------------------------------------------------------------------------------o
- 0|-----------------------------------------------------------------------------o
- 1|------------------------------------------o
- 2|-------------o
- 3|-o
- 4|o
- 5|o
- 6|o
- 7|o
  ```
 
 1. The receiver program is called `ogre_console`. The receiver program streams the measurement data to STDOUT.

@@ -1,6 +1,6 @@
 **Supported Operating Systems:**
 
-* Ubuntu 14.04 LTS (trusty)
+* Ubuntu 14.04 LTS (trusty) 64Bit
 
 **Setup the GOOSE PC platform**
 

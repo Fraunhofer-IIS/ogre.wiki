@@ -56,3 +56,5 @@ antenna_power_off
 1. The receiver program is called `ogre_console`. The receiver program streams the measurement data to STDOUT.
 
 1. The output format of the receiver is OGRP. See https://github.com/Fraunhofer-IIS/ogrp.
+
+1. If you want access remotely to the GOOSE PC the package `openssh-server` has to be installed.

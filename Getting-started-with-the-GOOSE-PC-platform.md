@@ -16,6 +16,8 @@
 
 1. Install the package on the PC: ```sudo dpkg -i PACKAGE_NAME```
 
+1. Install the package dependencies: ```sudo apt-get -y -f install```
+
 1. Create an upstart script ```/etc/init/fhgpcie.conf``` with the following content:
 
  ```
@@ -42,15 +44,60 @@ script
 end script
  ```
 
-1. Reboot
+1. Add the user to the group "dialout": ```sudo adduser USERNAME dialout```
 
-1. Download and unpack ```fhgpcie_console``` (https://github.com/Fraunhofer-IIS/ogre/releases). Copy to ```/usr/local/bin```.
+1. Reboot
 
 1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default. Overcurrent is indicated by the LED on the front-end board (V603).
 
  ```
 antenna_power_on
 antenna_power_off
+ ```
+
+1. Check the gain of the front-end with `read_sample_rec`. If it shows no Gaussian distribution, press the reset button on the front-end board (S400). With the _-s_ option the signal can be selected.
+
+ ```
+(goose-arm-rootfs-build)root@goose:~# read_sample_rec -s E1
+sh: 1: /usr/bin/lsof: not found
+finished
+-8|o
+-7|o
+-6|o
+-5|o
+-4|--o
+-3|--------------o
+-2|--------------------------------------------o
+-1|-------------------------------------------------------------------------------o
+ 0|-----------------------------------------------------------------------------o
+ 1|------------------------------------------o
+ 2|-------------o
+ 3|-o
+ 4|o
+ 5|o
+ 6|o
+ 7|o
+ ```
+ ```
+(goose-arm-rootfs-build)root@goose:~# read_sample_rec -s E5
+sh: 1: /usr/bin/lsof: not found
+finished
+-8|o
+-7|o
+-6|o
+-5|o
+-4|--o
+-3|---------------o
+-2|---------------------------------------------o
+-1|-------------------------------------------------------------------------------o
+ 0|------------------------------------------------------------------------------o
+ 1|-------------------------------------------o
+ 2|-------------o
+ 3|--o
+ 4|o
+ 5|o
+ 6|o
+ 7|o
  ```
 
 1. The receiver program is called `ogre_console`. The receiver program streams the measurement data to STDOUT.

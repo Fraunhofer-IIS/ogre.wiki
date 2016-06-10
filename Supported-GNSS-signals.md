@@ -1,7 +1,7 @@
 GNSS         | Signal    | Supported         | Comment
 -------------|-----------|-------------------|---------------------------------
 GPS          | L1CA      | yes               |
-GPS          | L2CM      | no                | planned for Release 0.5.1
+GPS          | L2CM      | yes               | Release v0.5.0
 GPS          | L2CM+L2CL | no                |
 GPS          | L5I       | yes               |
 GPS          | L5I+L5Q   | no                |

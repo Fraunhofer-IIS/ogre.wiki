@@ -1,3 +1,28 @@
+# From Release v0.5.0 and for PC version (Ubuntu 14.04 LTS)
+
+https://github.com/Fraunhofer-IIS/ogre/releases/tag/v0.5.0
+
+1. Checkout RTKLIB
+
+ ```
+cd
+git clone https://github.com/Fraunhofer-IIS/RTKLIB.git
+cd RTKLIB
+git checkout fhg
+ ```
+1. Build RTKLIB
+
+ ```
+mkdir build
+cd build
+cmake ..
+make
+ ```
+
+# Until Release v0.4.0
+
+https://github.com/Fraunhofer-IIS/ogre/releases/tag/v0.4.0
+
 The problem on SBC is the old libjson-c library which has not all functions available. You can use libjson-c from github.
 
 1. Uninstall libjson-c development package

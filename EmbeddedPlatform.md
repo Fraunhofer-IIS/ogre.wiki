@@ -5,17 +5,51 @@ package you find a README with instructions, a "hello world" example and a "chro
 
 ### How to build a "Hello World" program for embedded platform
 
-* install qemu-arm-static and schroot: <br>
+* install qemu-arm-static and schroot:
+
  `sudo apt-get install qemu-arm-static schroot`
-* download the latest version of arm_package and kontron_image <br>
+* download the latest version of arm_package and ubuntu_image
+
  https://github.com/Fraunhofer-IIS/ogre/releases
-* the md5sum should be checked: <br>
+* the md5sum should be checked:
+
  `md5sum -c checksum.md5`
-* unpack the arm-package: <br>
-`tar -xvf goose-arm-package-$(VERSION)-Linux.tar.gz`
-* change to ARM rootfs: <br>
-`img_path=/PATH/TO/KONTRON-IMAGE goose-arm-package-$(VERSION)-Linux/bin/goose-chroot.sh`
-* build and execute the hello world program for ARM (included in arm_package): <br>
-`cd /PATH/TO/EXAMPLE`<br>
-`make`<br>
-`./hello_world`
+* unpack the arm-package:
+
+ `tar -xvf goose-arm-package-$(VERSION)-Linux.tar.gz`
+* change to ARM rootfs:
+
+ `img_path=/PATH/TO/UBUNTU-IMAGE goose-arm-package-$(VERSION)-Linux/bin/goose-chroot.sh`
+* build and execute the hello world program for ARM (included in arm_package):
+
+ ```
+cd /PATH/TO/EXAMPLE
+make
+./hello_world
+ ````
+
+### Setup a persistent build environment
+
+* install qemu-arm-static and schroot:
+
+ `sudo apt-get install qemu-arm-static schroot`
+* download the latest version of Ubuntu image
+
+ https://github.com/Fraunhofer-IIS/ogre/releases
+* the md5sum should be checked:
+
+ `md5sum -c checksum.md5`
+* unpack the Ubuntu image:
+
+ `tar -xvf ubuntu_14.04_arm_fhg_$(VERSION).tar.gz`
+* create a entry in /etc/schroot/schroot.conf (/PATH/TO/ROOTFS/DIRECTORY and USERNAME have to be changed)
+
+ ```
+[ubuntu-arm]
+type=directory
+directory=/PATH/TO/ROOTFS/DIRECTORY
+users=USERNAME
+ ```
+* change to build environment
+
+ `schroot -c ubuntu-arm`

@@ -1,4 +1,7 @@
-* Check before: This description assumes that the device of the SD card is /dev/sdb
+## Update with a Linux PC
+* plug the SD Card to a card reader (mounted to an Linux PC x86_64)
+* Find the name of the mounted SD card using e.g. `lsblk`
+* **This description assumes that the device of the SD card is /dev/sdb**
 * Ensure that no partition of the SD card is mounted
 
  `sudo umount -lf $(mount -l | grep /dev/sdb | awk '{print $3}')`

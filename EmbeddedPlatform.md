@@ -5,7 +5,7 @@ package you find a README with instructions, a "hello world" example and a "chro
 
 ### How to build a "Hello World" program for embedded platform
 
-* install qemu-arm-static and schroot:
+* install qemu-arm-static (debian package qemu-user-static) and schroot (debian package schroot):
 
  `sudo apt-get install qemu-arm-static schroot`
 * download the latest version of arm_package and ubuntu_image
@@ -30,7 +30,7 @@ make
 
 ### Setup a persistent build environment
 
-* install qemu-arm-static and schroot:
+* install qemu-arm-static (debian package qemu-user-static) and schroot (debian package schroot):
 
  `sudo apt-get install qemu-arm-static schroot`
 * download the latest version of Ubuntu image

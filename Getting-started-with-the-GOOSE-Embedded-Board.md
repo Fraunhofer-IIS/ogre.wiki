@@ -174,7 +174,6 @@ nc <HOSTNAME> 8000
 
 ![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_rs232.png)
 
-```
 1. The SBC has one CAN connector (X1006):
 
 ![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_can.png)

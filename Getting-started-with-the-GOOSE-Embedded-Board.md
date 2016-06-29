@@ -179,6 +179,7 @@ nc <HOSTNAME> 8000
  * Eliminates the Need for a Bipolar ±12V Supply. 
  * Enables Single Supply Operation from +5V Supply. 
  * Schematic (X1004) and X101 for power supply on GCBB.  
+Here, the connection is demonstrated between SBC power, RS232 , and Max232 with different color Pins. 
 
 ![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_max_rs232.png)
 

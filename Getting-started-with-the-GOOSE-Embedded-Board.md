@@ -174,9 +174,13 @@ nc <HOSTNAME> 8000
 
 ![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_rs232.png)
 
-1. The serial connector RS232 can be operational with support of MAX232 board. MAX232 Board is used to connect the MAX232 circuit to a prototype board. This circuit is necessary for establishing RS232 communication.Eliminates the Need for a Bipolar ±12V Supply. Enables Single Supply Operation from +5V Supply. Schematic (X1004) and X101 for power supply on GCBB.  
+1. The serial connector RS232 can be operational with support of MAX232 board. MAX232 Board is used to connect the MAX232 circuit to a prototype board. 
+ * This circuit is necessary for establishing RS232 communication.
+ * Eliminates the Need for a Bipolar ±12V Supply. 
+ * Enables Single Supply Operation from +5V Supply. 
+ * Schematic (X1004) and X101 for power supply on GCBB.  
 
-![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_com_RS232.png)
+![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_comm_RS232.png)
 
 1. The SBC has one CAN connector (X1006):
 

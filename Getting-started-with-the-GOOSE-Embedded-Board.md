@@ -180,7 +180,7 @@ nc <HOSTNAME> 8000
  * Enables Single Supply Operation from +5V Supply. 
  * Schematic (X1004) and X101 for power supply on GCBB.  
 
-![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_comm_RS232.png)
+![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_max_rs232.png)
 
 1. The SBC has one CAN connector (X1006):
 

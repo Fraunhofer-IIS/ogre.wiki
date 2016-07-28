@@ -19,7 +19,7 @@ sudo mkfs.ext2 /dev/sdb1
  ```
 sudo mount /dev/sdb1 /mnt/
 sudo tar -xvf ubuntu_14.04_arm_fhg_$(VERSION).tar.gz
-sudo rsync -aHP ./rootfs /mnt/
+sudo rsync -aHP ./rootfs/ /mnt/
 sync
 sudo umount /mnt
 ```

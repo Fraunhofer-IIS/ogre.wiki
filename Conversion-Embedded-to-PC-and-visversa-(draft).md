@@ -11,5 +11,6 @@
 10. Fix the SBC on GOOSE with the two plastic screws
 11. Fix the Embedded GOOSE and the plastic airflow shield on the plastic carrier with fan
 12. Connect the cable of fan correctly with X101
-
+![Connector with pin1 marked]( ogre/Fan_connector2.jpg )
  * silver marked pin of the connector is connected with pin1 of X101
+![Position of X101]( ogre/GCBB-X101_connector.jpg )

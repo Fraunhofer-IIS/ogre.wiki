@@ -10,7 +10,7 @@
 9. Plug in SBC into SMARC connector
 10. Fix the SBC on GOOSE with the two plastic screws
 11. Fix the Embedded GOOSE and the plastic airflow shield on the plastic carrier with fan
-12. Connect the cable of fan correctly with X101
+12. Connect the cable of fan correctly with X101 (where blue is negative and red is positive)
 ![Connector with pin1 marked](https://github.com/Fraunhofer-IIS/ogre/blob/master/Fan_connector_x101_1.jpg )
  * pin1(blue) of X101 and red is positive connected in pin2 in the back 
 ![Position of X101](https://github.com/Fraunhofer-IIS/ogre/blob/master/Fan_connector_x101_2.jpg)

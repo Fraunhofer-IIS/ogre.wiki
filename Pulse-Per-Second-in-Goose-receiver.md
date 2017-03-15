@@ -1,3 +1,5 @@
+# 1PPS - Pulse Per Second at measurement interrupt to synchronize the IMU with Goose receiver
+Pulse Per Second at measurement interrupt to synchronize the IMU with Goose receiver
 Pulse per second is an electrical signal that has a width of less than one second and a sharply rising or abruptly falling edge that accurately repeats once per second.
 There are two measures of the signal: one is the signal accuracy and the other is its precision.
 1. Accuracy is how close the signal edge is to the actual UTC 

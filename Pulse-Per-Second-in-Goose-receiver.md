@@ -4,3 +4,5 @@ Pulse per second is an electrical signal that has a width of less than one secon
 There are two measures of the signal: one is the signal accuracy and the other is its precision.
 1. Accuracy is how close the signal edge is to the actual UTC 
 2. The second measurement is the precision, which is how much the PPS signal edge changes from one second to the other. 
+![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/ )
+![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/ )

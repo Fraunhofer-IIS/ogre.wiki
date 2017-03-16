@@ -16,4 +16,4 @@ The Goose GCBB board has x1001 GPIO'S Pin which can be used for external input/o
 The above picture demonstrates that there is a synchronization between the pseudoranges and the pulse every 1 sec. 
 Even if we increase the measurement rate to 1 to 8(Hz) the output pulse is 1Hz at every pseudorange.
 
-This pulse can be used with the external IMU to synchronize the IMU with the goose receiver. 
+This pulse can be outputted to the external IMU to synchronize it with the goose receiver. 

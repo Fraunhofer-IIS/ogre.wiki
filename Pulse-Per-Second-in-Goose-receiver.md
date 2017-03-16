@@ -7,7 +7,7 @@ There are two measures of the signal: one is the signal accuracy and the other i
 The below pictures describes, how to test the pulse per second output.
 The Goose GCBB board has x1001 GPIO'S Pin which can be used for external input/output by the user
 * Use the oscilloscope with passive probe cable (10:1 300MHz) with a ground lead cable 
-* Use the probe and connect with pin1 in GCBB board, shown in the picture below:
+* Use the probe and connect it with pin4 in GCBB board, shown in the picture below:
 ![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/PPS_GPIO.jpg )
 * The 1Hz waves can be seen on the oscilloscope screen
 ![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/PPS.png)

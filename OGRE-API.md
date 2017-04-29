@@ -1,20 +1,6 @@
-## FILES
+## Documentation
 
-### HEADER
-
-/usr/include/OgreControllerBackend.h
-
-/usr/include/Gnss.h
-
-/usr/include/ExternalTrackingIfc.h
-
-### LIBS
-
-/usr/lib/libOgreControllerBackend.a
-
-/usr/lib/libmeschach.a
-
-/usr/lib/static/libfhgpcie.a
+http://fraunhofer-iis.github.io/ogre/
 
 ## Example
 

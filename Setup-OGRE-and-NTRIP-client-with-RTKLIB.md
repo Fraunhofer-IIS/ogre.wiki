@@ -15,16 +15,16 @@ inpstr2-nmealon    =11.128562726      # (deg)
 
 pos1-posmode       =kinematic # (0:single,1:dgps,2:kinematic,3:static,4:movingbase,5:fixed,6:ppp-kine,7:ppp-static)
 pos1-frequency     =l1             # (1:l1,2:l1+l2,3:l1+l2+l5,4:l1+l2+l5+l6,5:l1+l2+l5+l6+l7)
-pos1-soltype       =backward       # (0:forward,1:backward,2:combined)
+pos1-soltype       =forward        # (0:forward,1:backward,2:combined)
 pos1-elmask        =10             # (deg)
-pos1-dynamics      =on             # (0:off,1:on)
-pos1-tidecorr      =on             # (0:off,1:on)
-pos1-ionoopt       =brdc           # (0:off,1:brdc,2:sbas,3:dual-freq,4:est-stec,5:ionex-tec,6:qzs-brdc,7:qzs-lex,8:vtec_sf,9:vtec_ef,10:gtec)
-pos1-tropopt       =saas           # (0:off,1:saas,2:sbas,3:est-ztd,4:est-ztdgrad)
+pos1-dynamics      =off            # (0:off,1:on)
+pos1-tidecorr      =off            # (0:off,1:on)
+pos1-ionoopt       =off            # (0:off,1:brdc,2:sbas,3:dual-freq,4:est-stec,5:ionex-tec,6:qzs-brdc,7:qzs-lex,8:vtec_sf,9:vtec_ef,10:gtec)
+pos1-tropopt       =off            # (0:off,1:saas,2:sbas,3:est-ztd,4:est-ztdgrad)
 pos1-sateph        =brdc           # (0:brdc,1:precise,2:brdc+sbas,3:brdc+ssrapc,4:brdc+ssrcom)
 pos1-exclsats      =               # (prn ...)
 pos1-navsys        =1              # (1:gps+2:sbas+4:glo+8:gal+16:qzs+32:comp)
-pos2-armode        =continuous     # (0:off,1:continuous,2:instantaneous,3:fix-and-hold)
+pos2-armode        =fix-and-hold   # (0:off,1:continuous,2:instantaneous,3:fix-and-hold)
 pos2-gloarmode     =off            # (0:off,1:on,2:autocal)
 pos2-arthres       =3  
 pos2-arlockcnt     =0  
@@ -104,17 +104,17 @@ inpstr2-type       =ntripcli         # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,
 inpstr3-type       =off            # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,7:ntripcli,8:ftp,9:http)
 inpstr3-path       =
 inpstr3-format     =rtcm3          # (0:rtcm2,1:rtcm3,2:oem4,3:oem3,4:ubx,5:ss2,6:hemis,7:skytraq,8:gw10,9:javad,15:sp3)
-outstr1-type       =tcpsvr           # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
+outstr1-type       =tcpsvr         # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
 outstr2-type       =off            # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
 outstr1-path       =:@*:9000/:
 outstr2-path       =
-outstr1-format     =llh            # (0:llh,1:xyz,2:enu,3:nmea)
+outstr1-format     =nmea           # (0:llh,1:xyz,2:enu,3:nmea)
 outstr2-format     =               # (0:llh,1:xyz,2:enu,3:nmea)
-logstr1-type       =file           # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
-logstr2-type       =file           # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
+logstr1-type       =off            # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
+logstr2-type       =off            # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
 logstr3-type       =off            # (0:off,1:serial,2:file,3:tcpsvr,4:tcpcli,6:ntripsvr)
-logstr1-path       =rover.log
-logstr2-path       =base.log
+logstr1-path       =
+logstr2-path       =
 logstr3-path       =
 misc-svrcycle      =10             # (ms)
 misc-timeout       =10000          # (ms)
@@ -125,7 +125,7 @@ misc-navmsgsel     =all            # (0:all,1:rover,2:base,3:corr)
 misc-proxyaddr     =
 misc-fswapmargin   =30             # (s)
  ```
-1. Start `ogre_console`
+1. Start `ogre_console --gnss-gps`
 1. Start `rtkrcv -o ntrip.conf`
  - Type `start`
 1. RTK position is available at TCP port 9000

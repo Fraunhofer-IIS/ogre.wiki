@@ -4,7 +4,7 @@
 cd
 git clone https://github.com/Fraunhofer-IIS/RTKLIB.git
 cd RTKLIB
-git checkout fhg
+git checkout rtklib_2.4.3
  ```
 1. Build RTKLIB
 

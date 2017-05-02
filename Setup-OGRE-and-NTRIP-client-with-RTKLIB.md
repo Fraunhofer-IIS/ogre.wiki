@@ -125,7 +125,7 @@ misc-navmsgsel     =all            # (0:all,1:rover,2:base,3:corr)
 misc-proxyaddr     =
 misc-fswapmargin   =30             # (s)
  ```
-1. Start `ogre_console --gnss-gps`
+1. Start `ogre_console --gnss-gps --ogrp-output=1`
 1. Start `rtkrcv -o ntrip.conf`
  - Type `start`
 1. RTK position is available at TCP port 9000

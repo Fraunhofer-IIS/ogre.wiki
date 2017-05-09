@@ -54,6 +54,7 @@ out-solstatic      =all            # (0:all,1:single)
 out-nmeaintv1      =0              # (s)
 out-nmeaintv2      =0              # (s)
 out-outstat        =off            # (0:off,1:state,2:residual)
+out-outsingle      =on
 stats-eratio1      =150
 stats-eratio2      =100
 stats-errphase     =0.01           # (m)

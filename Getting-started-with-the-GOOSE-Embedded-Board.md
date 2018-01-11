@@ -159,16 +159,13 @@ Label # | Schematic # | Unit               | Comment
     Runtime (ms):   221             0               0
     ...
     ```
-1. The receiver program is called `ogre_console`. CPU core 1 is reserved for GNSS applications. To bind a process to this core, use `taskset`. The receiver program streams the measurement data to TCP port _8000_.
+1. The receiver program is called `ogre_console`. CPU core 1 is reserved for GNSS applications. To bind a process to this core, use `taskset`.
 
     ```
-    taskset -c 1 ogre_console
+    taskset -c 1 ogre_console --gnss-gps
     ```
-1. You can get the data of the receiver on each PC in the local network. On linux machines you can use netcat:
-
-    ```
-    nc <HOSTNAME> 8000
-    ```
+1. The default data output is STDOUT, but can be changes with the option "--ogrp-output".
+1. For more options use `ogre_console --help`.
 1. The output format of the receiver is OGRP. See https://github.com/Fraunhofer-IIS/ogrp.
 1. [Serial connection](https://github.com/Fraunhofer-IIS/ogre/wiki/Serial-connection-on-the-embedded-board)
 1. The SBC has one CAN connector (X1006):

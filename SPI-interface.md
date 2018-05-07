@@ -1,0 +1,1 @@
+![GOOSE board](https://github.com/Fraunhofer-IIS/ogre/blob/master/spi.png)

@@ -162,7 +162,7 @@ Label # | Schematic # | Unit               | Comment
 1. The receiver program is called `ogre_console`. CPU core 1 is reserved for GNSS applications. To bind a process to this core, use `taskset`.
 
     ```
-    taskset -c 1 ogre_console --gnss-gps
+    taskset -c 1 ogre_console --gps-l1
     ```
 1. The default data output is STDOUT, but can be changes with the option "--ogrp-output".
 1. For more options use `ogre_console --help`.

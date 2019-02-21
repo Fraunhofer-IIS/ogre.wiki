@@ -1,6 +1,6 @@
 **Supported Operating Systems:**
 
-* Ubuntu 14.04 LTS (trusty) 64Bit
+* Ubuntu 16.04 LTS (Xenial Xerus) 64Bit
 
 **Setup the GOOSE PC platform**
 
@@ -18,33 +18,7 @@
 
 1. Install the package dependencies: ```sudo apt-get -y -f install```
 
-1. Create an upstart script ```/etc/init/fhgpcie.conf``` with the following content:
-
- ```
-start on runlevel [2345]
-
-script
-    SYMLINK=/dev/fhgpcie
-    OWNER_GROUP=root:dialout
-    MOD=770
-    rm -f $SYMLINK
-    for device_path in $(ls -1d /sys/bus/pci/devices/*) ; do
-        VENDOR=$(cat $device_path/vendor)
-        DEVICE=$(cat $device_path/device)
-        if [ "$VENDOR" = "0x10ee" ] && [ "$DEVICE" = "0x7024" ] ; then
-            RESOURCE=$device_path/resource0
-            chown $OWNER_GROUP $RESOURCE
-            chmod $MOD $RESOURCE
-            ln -s $RESOURCE $SYMLINK
-            chown -h $OWNER_GROUP $SYMLINK
-            chmod $MOD $SYMLINK
-            break
-        fi  
-    done
-end script
- ```
-
-1. Add the user to the group "dialout": ```sudo adduser USERNAME dialout```
+1. Add the user to the group "dialout": ```sudo usermod -a -G USERNAME dialout```
 
 1. Reboot
 

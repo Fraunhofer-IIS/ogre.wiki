@@ -55,10 +55,10 @@
 1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default. Overcurrent is indicated by the LED on the front-end board (V603).
 
 
- ```
-antenna_power_on
-antenna_power_off
- ```
+   ```
+   antenna_power_on
+   antenna_power_off
+   ```
 
 1. Check the gain of the front-end with `read_sample_rec`. If it shows no Gaussian distribution, press the reset button on the front-end board (S400). With the _-s_ option the signal can be selected.
 

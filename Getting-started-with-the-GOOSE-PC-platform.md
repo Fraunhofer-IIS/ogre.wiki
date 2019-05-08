@@ -14,8 +14,7 @@
     ```
     * A line containing the name and id of the XIlinx device can be seen.
 
-    * Type the following command to check if pci module is correctly
-    * initialized by its corresponding driver
+    * Type the following command to check if pci module is correctly initialized by its corresponding driver
     ``` 
     lspci -vv -k
     ``` 

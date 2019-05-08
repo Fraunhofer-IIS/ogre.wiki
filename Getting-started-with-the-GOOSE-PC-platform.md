@@ -12,9 +12,9 @@
     ```
     pci | grep -i xilinx
     ```
-  ``` 
-  pci | grep -i xilinx
-  ```
+   ``` 
+   pci | grep -i xilinx
+   ```
 1. Connect an antenna to the SMA connector (backplane riser card)
 
 1. Download the GOOSE Debian package for x86/64: https://github.com/Fraunhofer-IIS/ogre/releases

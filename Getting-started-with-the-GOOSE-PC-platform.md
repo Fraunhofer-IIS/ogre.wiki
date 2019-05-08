@@ -39,7 +39,6 @@ The PCIe GOOSE board is added as a new interface /dev/fhgpcie which needs to be 
  ```
 sudo chown root:dialout /dev/fhgpcie
  ```
-
 1. Connect an antenna to the SMA connector (backplane riser card)
 
 1. Download the GOOSE Debian package for x86/64: https://github.com/Fraunhofer-IIS/ogre/releases

@@ -24,11 +24,11 @@
     Subsystem: Xilinx Corporation Device 0007
     Control: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx-
     ``` 
-    * Please note that the following should be enabled, where  +  here shows enable and  -  shows disable. If they are disabled type the  following command to make them enabled.
+    * Please note that the below mention options should be enabled, where  +  here shows enable and  -  shows disable. 
     ``` 
     I/O+ Mem+ BusMaster+
     ``` 
-     
+    * If they are disabled type the following command to make them enable.
     ``` 
     sudo setpci -d 10ee:7024 COMMAND=0007
     ``` 

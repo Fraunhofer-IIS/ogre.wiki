@@ -10,6 +10,44 @@
 
 1. Connect the prepared setup to a free PCIexpress slot of the PC
 
+After the GOOSE board is updated and plugged in to the PCIe port on the computer, the PC has to recongize the new PCIe device. To make sure that the device is recognized you can list the pci devices:
+ ```
+lspci | grep -i xilinx
+ ```
+You should see a line containing the name and id of the XIlinx device.
+Type the following command to check if pci module is correctly initialied by its corresponding driver
+ ```
+lspci -vv -k
+ ```
+
+ ```
+Memory controller: Xilinx Corporation Device 7024
+Subsystem: Xilinx Corporation Device 0007
+Control: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx-
+ ```
+Please note that the following
+ ```
+I/O+ Mem+ BusMaster+
+ ```
+should be enabled, where  +  here shows enable and  -  shows disable. If they are disabled type the following command to make them enabled.
+
+ ```
+sudo setpci -d 10ee:7024 COMMAND=0007
+ ```
+Check again if these configuartions are propely enabled. 
+
+The PCIe GOOSE board is added a a new interface /dev/fhgpcie which needs to be added to the dialout group:
+
+sudo chown root:dialout /dev/fhgpcie
+
+After rebooting, you should be able to use the GOOSE board using the ogre commands.
+You can check the gain of the front-end with read_sample_rec. If it shows no Gaussian distribution, press the reset button on the front-end board (S400). With the -s option the signal can be selected
+
+The receiver program is called ogre_console. Different GNSS sytems and corresponding signals can be enabled/disabled and the receiver program can streams the measurement data to STDOUT, TCP or zeromq.
+To see all the option type 
+
+ogre_console --help
+
 1. Connect an antenna to the SMA connector (backplane riser card)
 
 1. Download the GOOSE Debian package for x86/64: https://github.com/Fraunhofer-IIS/ogre/releases

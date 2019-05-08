@@ -12,9 +12,9 @@
 ```
 lspci | grep -i xilinx
 ```
-* A line containing the name and id of the XIlinx device can be seen.
+ * A line containing the name and id of the XIlinx device can be seen.
 
-* Type the following command to check if pci module is correctly initialized by its corresponding driver
+ * Type the following command to check if pci module is correctly initialized by its corresponding driver
 ```
 lspci -vv -k
  ```
@@ -32,7 +32,6 @@ Control: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SE
  sudo setpci -d 10ee:7024 COMMAND=0007
  ```
 * Check again if these configurations are properly enabled. 
-
 * The PCIe GOOSE board is added as a new interface /dev/fhgpcie which needs to be added to the dialout group:
  ```
  sudo chown root:dialout /dev/fhgpcie

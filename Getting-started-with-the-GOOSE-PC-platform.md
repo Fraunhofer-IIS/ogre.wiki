@@ -9,32 +9,8 @@
 1. Replace the Single Board Computer (SBC) by the delivered riser card and connect the MMCX cable
 
 1. Connect the prepared setup to a free PCIexpress slot of the PC. After the GOOSE board is updated and plugged in to the PCIe port on the computer, the PC has to recognize the new PCIe device. To make sure that the device is recognized you can list the pci devices:
- ```
- lspci | grep -i xilinx
- ```
-    * A line containing the name and id of the XIlinx device can be seen.
-
-    * Type the following command to check if pci module is correctly initialized by its corresponding driver
- ```
- lspci -vv -k
- ```
- ```
- Memory controller: Xilinx Corporation Device 7024
- Subsystem: Xilinx Corporation Device 0007
- Control: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx-
- ```
-    * Please note that the following should be enabled, where  +  here shows enable and  -  shows disable. If they are disabled type the  following command to make them enabled.
- ```
- I/O+ Mem+ BusMaster+
- ```
-
- ```
- sudo setpci -d 10ee:7024 COMMAND=0007
- ```
-    * Check again if these configurations are properly enabled. 
-    * The PCIe GOOSE board is added as a new interface /dev/fhgpcie which needs to be added to the dialout group:
- ```
- sudo chown root:dialout /dev/fhgpcie
+ ``` 
+ pci | grep -i xilinx
  ```
 1. Connect an antenna to the SMA connector (backplane riser card)
 
@@ -49,6 +25,7 @@
 1. Reboot
 
 1. Enable/disable antenna power (4.5V DC, max. 80mA). It is disabled by default. Overcurrent is indicated by the LED on the front-end board (V603).
+
 
  ```
 antenna_power_on

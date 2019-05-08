@@ -33,8 +33,7 @@
     sudo setpci -d 10ee:7024 COMMAND=0007
     ``` 
     * Check again if these configurations are properly enabled. 
-    * The PCIe GOOSE board is added as a new interface /dev/fhgpcie which
-    * needs to be added to the dialout group:
+    * The PCIe GOOSE board is added as a new interface /dev/fhgpcie which needs to be added to the dialout group:
     ``` 
     sudo chown root:dialout /dev/fhgpcie
     ``` 

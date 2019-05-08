@@ -9,9 +9,9 @@
 1. Replace the Single Board Computer (SBC) by the delivered riser card and connect the MMCX cable
 
 1. Connect the prepared setup to a free PCIexpress slot of the PC. After the GOOSE board is updated and plugged in to the PCIe port on the computer, the PC has to recognize the new PCIe device. To make sure that the device is recognized you can list the pci devices:
-     ```
-     pci | grep -i xilinx
-     ```
+    ```
+    pci | grep -i xilinx
+    ```
 1. Connect an antenna to the SMA connector (backplane riser card)
 
 1. Download the GOOSE Debian package for x86/64: https://github.com/Fraunhofer-IIS/ogre/releases

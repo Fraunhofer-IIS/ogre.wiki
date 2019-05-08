@@ -101,7 +101,7 @@
     7|o
     ```
 
-1. The receiver program is called `ogre_console`. Different GNSS systems and corresponding signals can be enabled/disabled and the receiver program can streams the measurement data to STDOUT, TCP or zeromq.
+1. The receiver program is called `ogre_console`. Different GNSS systems and the corresponding signals can be enabled/disabled and the receiver program can streams the measurement data to STDOUT, TCP or zeromq.
 To see all the option type 
    ```
    ogre_console --help

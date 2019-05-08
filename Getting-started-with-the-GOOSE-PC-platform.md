@@ -4,9 +4,9 @@
 
 **Setup the GOOSE PC platform**
 
-1. Unmount the GOOSE LNA board with antenna and disconnect the MMCX cable
+* 1. Unmount the GOOSE LNA board with antenna and disconnect the MMCX cable
 
-1. Replace the Single Board Computer (SBC) by the delivered riser card and connect the MMCX cable
+* 1. Replace the Single Board Computer (SBC) by the delivered riser card and connect the MMCX cable
 
 1. Connect the prepared setup to a free PCIexpress slot of the PC. After the GOOSE board is updated and plugged in to the PCIe port on the computer, the PC has to recognize the new PCIe device. To make sure that the device is recognized you can list the pci devices:
 ```

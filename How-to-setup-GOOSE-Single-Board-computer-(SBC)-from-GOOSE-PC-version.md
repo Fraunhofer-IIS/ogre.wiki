@@ -1,5 +1,4 @@
-# How-to-setup GOOSE Single Board computer (SBC) from GOOSE PC version
-
+## List of cables and connectors required
 | Name | Details | Quantity | Comments |
 | ---- | ------- | -------  | -------- |
 |USB3.0 cable |cable type A to A | 01 |for external connection |
@@ -13,7 +12,7 @@
 |Power switch |housing ON-OFF switch | 01 |internel use |
 |SD card connector |housing micro SD card connector | 01 |internel use |
 |RS232 connector |housing female connector | 01 |internel use |
-|Fan ||5V, 0.9W | 01 |housing |
+|Fan |5V, 0.9W | 01 |housing |
 |Antenna cable |SMA | 01 ||internel use |
 |PPS cable |SMA | 01 |internel use |
 |SMA connector |SMA | 02 |internel use |

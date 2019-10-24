@@ -18,7 +18,7 @@
 |SMA connector |SMA | 02 |internel use |
 
 ## Unplug GOOSE from PC and add SBC to it
- * Shut down PC{{{ sudo shutdown -h now }}} and switch off power at rear power switch
+ * Shut down PC {{ sudo shutdown -h now }} and switch off power at rear power switch
  * Open PC-housing on the left side
  * Unplug antenna cable
  * Unplug the GOOSE power connector

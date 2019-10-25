@@ -33,58 +33,62 @@
 ![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_1.jpg)
 
  * Unplug the Frontend as and plug in Single Board Computer (SBC) into SMARC connectorshown below:
-![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_add_sbc.jpg)
+![goose_pc_add_sbc](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_add_sbc.jpg)
 
  * Plug-in the Frontend again. 
  * Fix the SBC on GOOSE with the two plastic screws. As shown below:
-![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_sbc_with_description.jpg)
+![goose_sbc_with_description](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_sbc_with_description.jpg)
 
 ## Empty PRoPART housing
  * Start with an empty PRoPART housing:
-![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/empty_PRoPART_housing.jpg)
+![empty_PRoPART_housing](https://github.com/Fraunhofer-IIS/ogre/blob/master/empty_PRoPART_housing.jpg)
 
 ## PRoPART housing with connectors and GOOSE PC version receiver
  * Add the corresponding connectors and cables
-![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver.jpg)
+![PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver](https://github.com/Fraunhofer-IIS/ogre/blob/master/PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver.jpg)
 
 ## Connect USB2.0 cable to service Frontend GUI vendor requests
- * Connect the USB2.0 serial cable, please use the lower port of SBC as shown in the picture
-![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_a.jpg)
-![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_b.jpg)
+ * Connect the USB2.0 serial cable, please use the lower port of SBC as pointed in the picture
+![usb_2_cable_imx6_FE_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_a.jpg)
+![usb_2_cable_imx6_FE_b](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_b.jpg)
 
 ## Connect USB2.0 serial control interface cable
  * USB on the go, for kernel booting and accessing the SBC directly.
-
-{{attachment:usb_serial_ctrl_iface_a.JPG ||height="500"}} {{attachment:usb_serial_ctrl_iface_b.JPG ||height="500"}}
+![usb_serial_ctrl_iface_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_serial_ctrl_iface_a.jpg) ![usb_serial_ctrl_iface_b](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_serial_ctrl_iface_b.jpg)
 
 ## Connect CAN Bus connector
-{{attachment:CAN_BUS_connection.JPG ||height="500"}}
+![CAN_BUS_connection](https://github.com/Fraunhofer-IIS/ogre/blob/master/CAN_BUS_connection.jpg)
 
 ## Connect Fan connector
-{{attachment:Fan_connection_a.JPG ||height="500"}} {{attachment:Fan_connection_b.JPG ||height="500"}}
+![Fan_connection_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/Fan_connection_a.jpg)
+![Fan_connection_b](https://github.com/Fraunhofer-IIS/ogre/blob/master/Fan_connection_b.jpg)
 
 ## SD card cable connection
-{{attachment:SD_card_connector.JPG ||height="500"}}
+![SD_card_connector](https://github.com/Fraunhofer-IIS/ogre/blob/master/SD_card_connector.jpg)
 
 ## Power supply connector
-{{attachment:power_supply_connector.JPG ||height="500"}}
+![power_supply_connector](https://github.com/Fraunhofer-IIS/ogre/blob/master/power_supply_connector.jpg)
 
 ## PPS output and Antenna input connection
-{{attachment:PPS_connector.JPG ||height="500"}} {{attachment:PPS_out_antenna_in_connection.JPG ||height="500"}}
+![PPS_connector](https://github.com/Fraunhofer-IIS/ogre/blob/master/PPS_connector.jpg)
+![PPS_out_antenna_in_connection](https://github.com/Fraunhofer-IIS/ogre/blob/master/PPS_out_antenna_in_connection.jpg)
 
 ## USB 3.0 connection
-{{attachment:USB_3_0_connection.JPG ||height="500"}}
+![USB_3_0_connection_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/USB_3_0_connection_a.jpg)
 
 ## Ethernet connection (Type: RJ45)
-{{attachment:ethernet_a.JPG ||height="500"}} {{attachment:ethernet_b.JPG ||height="500"}}
+![ethernet_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/ethernet_a.jpg)
+![ethernet_b](https://github.com/Fraunhofer-IIS/ogre/blob/master/ethernet_b.jpg)
 
 ## USB 2.0 connection
-{{attachment:usb_2_0_a.JPG ||height="500"}} {{attachment:usb_2_0.JPG ||height="500"}}
+![usb_2_0_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_0_a.jpg)
+![usb_2_0](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_0.jpg)
 
 ## Plug in SD card
-{{attachment:insert_sd_card.JPG ||height="500"}}
+![insert_sd_card](https://github.com/Fraunhofer-IIS/ogre/blob/master/insert_sd_card.jpg)
 
 ## Final product
-{{attachment:complete_connection_a.JPG ||height="500"}} {{attachment:final_product_a.JPG ||height="500"}}
+![complete_connection_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/complete_connection_a.jpg)
+![final_product_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/final_product_a.jpg)
 
 

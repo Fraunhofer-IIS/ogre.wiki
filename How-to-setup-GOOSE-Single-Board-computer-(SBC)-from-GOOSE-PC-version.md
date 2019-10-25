@@ -18,7 +18,7 @@
 |SMA connector |SMA | 02 |internel use |
 
 ## Unplug GOOSE from PC and add SBC to it
- * Shut down PC {{ sudo shutdown -h now }} and switch off power at rear power switch
+ * Shut down PC from the terminal using **```sudo shutdown -h now```** and switch off power at rear power switch
  * Open PC-housing on the left side
  * Unplug antenna cable
  * Unplug the GOOSE power connector
@@ -48,7 +48,7 @@
 ![PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver](https://github.com/Fraunhofer-IIS/ogre/blob/master/PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver.jpg)
 
 ## Connect USB2.0 cable to service Frontend GUI vendor requests
- * Connect the USB2.0 serial cable, please use the lower port of SBC as pointed in the picture
+ * Connect the USB2.0 serial cable, **please use the lower port of SBC as pointed in the picture**
 ![usb_2_cable_imx6_FE_a](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_a.jpg)
 ![usb_2_cable_imx6_FE_b](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_b.jpg)
 

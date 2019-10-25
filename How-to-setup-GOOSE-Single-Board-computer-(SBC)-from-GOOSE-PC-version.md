@@ -23,7 +23,7 @@
  * Unplug antenna cable
  * Unplug the GOOSE power connector
  * Remove PCIe slot bracket screw along with the main slot screw
-![goose_pc_with_description](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_with_description.jpg)
+![link goose_pc_with_description](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_with_description.jpg)
 
  * Remove the complete GOOSE receiver from the PC motherboard.
  * Remove GOOSE PCIe plugin card

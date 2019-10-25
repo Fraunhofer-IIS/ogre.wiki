@@ -32,10 +32,7 @@
  * After removing the PCIe Riser card the setup looks like:
 ![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_1.jpg)
 
- * Unplug the Frontend as shown below:
-![goose_pc_2](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_2.jpg)
-
- * Plug in Single Board Computer (SBC) into SMARC connector
+ * Unplug the Frontend as and plug in Single Board Computer (SBC) into SMARC connectorshown below:
 ![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/goose_pc_add_sbc.jpg)
 
  * Plug-in the Frontend again. 
@@ -44,50 +41,50 @@
 
 ## Empty PRoPART housing
  * Start with an empty PRoPART housing:
-{{attachment:empty_PRoPART_housing.JPG ||height="550"}}
+![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/empty_PRoPART_housing.jpg)
 
-= PRoPART housing with connectors and GOOSE PC version receiver =
- * Add the corresponding connectors and cables 
-{{attachment:PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver.JPG ||height="600"}}
+## PRoPART housing with connectors and GOOSE PC version receiver
+ * Add the corresponding connectors and cables
+![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/PRoPART_housing_with_interfaces_and_GOOSE_PC_version_receiver.jpg)
 
-= Connect USB2.0 cable to service Frontend GUI vendor requests =
- * Connect the USB2.0 serial cable, please use the lower port of SBC as shown in the picture [[https://wiki01.iis.fhg.de/los/How-to-setup%20GOOSE%20Single%20Board%20computer%20%28SBC%29%20from%20GOOSE%20PC%20version#USB_2.0_connection | step 10]]
+## Connect USB2.0 cable to service Frontend GUI vendor requests
+ * Connect the USB2.0 serial cable, please use the lower port of SBC as shown in the picture
+![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_a.jpg)
+![goose_pc_1](https://github.com/Fraunhofer-IIS/ogre/blob/master/usb_2_cable_imx6_FE_b.jpg)
 
-{{attachment:usb_2_cable_imx6_FE_a.JPG ||height="500"}} {{attachment:usb_2_cable_imx6_FE_b.JPG ||height="500"}}
-
-= Connect USB2.0 serial control interface cable =
+## Connect USB2.0 serial control interface cable
  * USB on the go, for kernel booting and accessing the SBC directly.
 
 {{attachment:usb_serial_ctrl_iface_a.JPG ||height="500"}} {{attachment:usb_serial_ctrl_iface_b.JPG ||height="500"}}
 
-= Connect CAN Bus connector =
+## Connect CAN Bus connector
 {{attachment:CAN_BUS_connection.JPG ||height="500"}}
 
-= Connect Fan connector =
+## Connect Fan connector
 {{attachment:Fan_connection_a.JPG ||height="500"}} {{attachment:Fan_connection_b.JPG ||height="500"}}
 
-= SD card cable connection =
+## SD card cable connection
 {{attachment:SD_card_connector.JPG ||height="500"}}
 
-= Power supply connector =
+## Power supply connector
 {{attachment:power_supply_connector.JPG ||height="500"}}
 
-= PPS output and Antenna input connection =
+## PPS output and Antenna input connection
 {{attachment:PPS_connector.JPG ||height="500"}} {{attachment:PPS_out_antenna_in_connection.JPG ||height="500"}}
 
-= USB 3.0 connection =
+## USB 3.0 connection
 {{attachment:USB_3_0_connection.JPG ||height="500"}}
 
-= Ethernet connection (Type: RJ45) =
+## Ethernet connection (Type: RJ45)
 {{attachment:ethernet_a.JPG ||height="500"}} {{attachment:ethernet_b.JPG ||height="500"}}
 
-= USB 2.0 connection =
+## USB 2.0 connection
 {{attachment:usb_2_0_a.JPG ||height="500"}} {{attachment:usb_2_0.JPG ||height="500"}}
 
-= Plug in SD card =
+## Plug in SD card
 {{attachment:insert_sd_card.JPG ||height="500"}}
 
-= Final product =
+## Final product
 {{attachment:complete_connection_a.JPG ||height="500"}} {{attachment:final_product_a.JPG ||height="500"}}
 
 

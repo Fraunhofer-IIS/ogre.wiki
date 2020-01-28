@@ -23,6 +23,8 @@ sudo rsync -aHP ./rootfs/ /mnt/
 sync
 sudo umount /mnt
 ```
+## Setting uboot configuration
+
 * Mount the SD card and boot
 * Stop the auto-boot by pressing any keyboard button and set the following uboot configurations. 
 * **These configurations are for Ubuntu 16.04**

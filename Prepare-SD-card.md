@@ -24,4 +24,19 @@ sync
 sudo umount /mnt
 ```
 * Mount the SD card and boot
-* Set the correct hostname in /etc/hostname (regarding DNS) 
+* Stop the auto-boot by pressing any keyboard button and set the following uboot configurations. 
+* **These configurations are for Ubuntu 16.04**
+ ```
+setenv fdtfile uImage.dtb
+setenv loadfdt ext2load mmc $\{bootdev\}:$\{bootpart\} $\{fdtaddr\} $\{fdtfile\}
+setenv sddev 1
+setenv sdpart 1 
+setenv sdroot '/dev/mmcblk1p1 rootwait rw'
+setenv sdboot 'setenv bootdev $\{sddev\}; setenv bootpart $\{sdpart\}; mmc dev $\{sddev\}; if mmc rescan; then if run loaduimage; then echo Booting from SD Card ...; if run loadfdt; then setenv bootargs console=ttymxc0,115200 root=$\{sdroot\} video=mxcfb0:dev=hdmi,1280x1024M@60,bpp=32; bootm $\{loadaddr\} - $\{fdtaddr\};fi;fi;fi'
+setenv bootdelay 12
+saveenv
+reset
+```
+
+* Allow to boot
+* Set the correct hostname in /etc/hostname (regarding DNS)

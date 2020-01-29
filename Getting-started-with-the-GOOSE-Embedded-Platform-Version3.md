@@ -10,3 +10,4 @@
 ### Power supply connection.
 * Take care of red dots
 ![GOOSE_Embedded_V1](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_03_power_connector.jpg)
+

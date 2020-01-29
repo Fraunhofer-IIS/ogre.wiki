@@ -27,9 +27,8 @@
 ![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_09_ethernet.jpg)
 
 ### Serial connection with Linux PC .
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_10_picocom_command_linux_PC.jpg)
+![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_10_picocom_command_linux_PC.jpg)
 
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_12_after_setup.jpg)
 
 ### Turn ON the receiver.
 ![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_11_power_on.jpg)

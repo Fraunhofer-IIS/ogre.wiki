@@ -1,5 +1,6 @@
 This page explains a step wise procedure to setup the GOOSE embedded platform V3 for initial tests.
-Note: The same steps applies for GOOSE embedded platform V1 and V2 also, the only difference is the interface connections.   
+
+**Note:** The same steps applies for GOOSE embedded platform V1 and V2 also, the only difference is the interface connections.   
 
 ### Components
 * GOOSE embedded platform **V3**

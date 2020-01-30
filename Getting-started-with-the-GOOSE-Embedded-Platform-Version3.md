@@ -5,31 +5,83 @@
 ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_01_components.jpg)
 
 ### Interfaces
-![GOOSE_Embedded_V3_interfaces](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_02_interfaces.jpg)
+![GOOSE_Embedded_V3_interfaces](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_02_interfaces.JPG)
 
 ### Power supply connection.
 * Take care of red dots
-![GOOSE_Embedded_V3_power](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_03_power_connector.jpg)
+![GOOSE_Embedded_V3_power_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_03_power_connector.jpg)
 
 ### Serial control cable connection.
 ![GOOSE_Embedded_V3_serial](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_04_ser_ctrl_ifc.jpg)
 
 ### Connect other end of USB with Linux PC.
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_05_ser_ctrl_ifc_with_linux_PC.jpg)
-
-### Connect Antenna.
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_07_antenna.jpg)
+![GOOSE_Embedded_V3_ser_ctrl](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_05_ser_ctrl_ifc_with_linux_PC.jpg)
 
 ### Plug in Power supply.
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_06_power_supply.jpg)
+![GOOSE_Embedded_V3_power_supply](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_06_power_supply.jpg)
+
+### Connect Antenna.
+![GOOSE_Embedded_V3_antenna](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_07_antenna.jpg)
 
 ### Connect Ethernet cable.
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_09_ethernet.jpg)
+![GOOSE_Embedded_V3_ethernet](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_09_ethernet.jpg)
 
-### Serial connection with Linux PC .
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_10_picocom_command_linux_PC.jpg)
-
+### Serial connection with Linux PC.
+* Use the **picocom** command in Linux to connect with the serial control interface as:
+``` 
+picocom -b 115200 /dev/ttyUSB0
+```
+![GOOSE_Embedded_picocom](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_10_picocom_command_linux_PC.jpg)
+ * In this example port **ttyUSB0** is detected by the kernel. Here is a quick method to check which port detected by kernel. After plugging in USB cable, you just issue:
+```
+dmesg | grep tty
+```
+This will output the **tty** devices detected by kernel, in the order that they were detected and with a time stamp.
 
 ### Turn ON the receiver.
-![GOOSE_Embedded_V3_after_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_11_power_on.jpg)
+![GOOSE_Embedded_power_on](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_11_power_on.jpg)
+
+### Kernel booting.
+* Kernel booting starts as:
+![GOOSE_Embedded_booting_starts](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_13_booting_kernel_start.jpg)
+
+* Kernel booting completes as:
+
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_14_booting_complete.jpg)
+
+### Login details.
+* goose login: **root**
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_15_login_user.jpg)
+* password: **root**
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_16_login_pass_root.jpg)
+* After logged in:
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_17_logged_in.jpg)
+
+### Initial tests to check if everything works fine.
+* Print the HW/SW version of the platform by typing:
+```
+print_version
+```
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_18_print_version.jpg)
+
+* Test if GNSS satellites can be acquired by typing:
+```
+acquire_os -9.58e6 L1 lsb f
+```
+type ``` acquire_os --help``` for details
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_19_acq_acquire_os.jpg)
+
+ * Acquisition results for GPS L1 with roof antenna, using the above command:
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_20_acquired_os_gps.jpg)
+
+### Safely shutdown the system.
+* type ``` shutdown -h now ``` as:
+
+![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_21_safely_shutdown.jpg)
+
+* Kernal pannic at the end (current problem)
+![GOOSE_Embedded_kernel_pannic_shutdown](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_22_kernel_pannic_while_shutdown.jpg)
+
+
+
 

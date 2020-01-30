@@ -1,4 +1,4 @@
-# GOOSE Single Board Computer (SBC) Versions
+## GOOSE Single Board Computer (SBC) Versions
 ## Version 1:
 ![GOOSE_Embedded_V1](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/GOOSE_Embedded_V1.jpg)
 

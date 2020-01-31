@@ -10,6 +10,14 @@ Follow [[ Getting started with the GOOSE Embedded Platform Version3 ]] till the 
 ### Make static IP address for GOOSE and notebook.
  * In order to communicate between the two.
 
+### Run the python script
+  * In GOOSE SBC root folder or any other place type ```
+flexiband_uart.py``` to run the python script for handling the usb request from FX3.
+  * If there is an error (like: can not import PCIeAccess or Properties) while executing the "flexiband_uart.py" then:
+   * Make sure the following two files exist
+    * "PCIeAccess.py" and "Properties.py" in ```
+root@goose-sbc-1:~/goose# ```
+
 ### Record
  * Make sure to connect the GNSS Antenna cable with GOOSE **Antenna_in**.
 

@@ -46,10 +46,10 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
   * In GOOSE SBC root folder or any other place type ```
 flexiband_uart.py``` to run the python script for handling the usb request from FX3.
 
-### Open the Flexiband GUI in notebook as:
- * Start the Flexiband GUI in notebbok, go to the folder where flexiband GUI is saved e.g. ```...../flexiband/build ``` and type ```./FLEXIBAND_GUI ``` (To open the GUI)
+### Open the Frontend GUI in notebook as:
+ * Start the Frontend GUI in notebbok, go to the folder where flexiband GUI is saved e.g. ```...../frontend/build ``` and type ```./Frontend_GUI ``` (To open the GUI)
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_09_frontend_detected.jpg)
- * Make sure that the frontend is detected as shown above.
+ * Make sure that the GOOSE Frontend is detected as shown above.
 
 ### Record
  * Make sure to connect the GNSS Antenna cable with GOOSE **Antenna_in**.
@@ -73,7 +73,7 @@ flexiband_uart.py``` to run the python script for handling the usb request from 
  * For single band L1 replay, in the frontend GUI select variant ``` Replay I-1m (L1_E1abc_B1_G1)/1``` as shown:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_14_selc_rep_var.jpg)
 
- * Then in GUI, specify the already recorded file and then press ``` run ``` or ```playback ```
+ * Then in the Frontend GUI, specify the already recorded file and then press ``` run ``` or ```playback ```
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_15_selc_rep_conf.jpg)
 
  * FrontendGUI => Frequency differs from GNSS Metadata file and selected variant! Click ``` OK ```

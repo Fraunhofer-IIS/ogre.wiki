@@ -25,19 +25,20 @@
 * Stop applications after test time has passed
   * Goose: stop application by '^c'
   * Septentrio: click 'Stop Logging', watch sept_test1_0000.sbf exists, close the Logging mask
-* Convert output to Rinex V3.03:
-  * Convert Septentrio output already within RxTools:
-    *  from RxControl use Tools -> SBF Converter ->
+
+### Convert output to Rinex V3.03:
+* Convert Septentrio output already within RxTools:
+  *  from RxControl use Tools -> SBF Converter ->
 <br\> Bild Converter, Bild Options, select 'OK', select 'Convert'
 <br\> SEPT0350.20N and SEPT0350.20O have been created
-  * move the result files to some dir 'evaluation', from where you can easily access the rtklib apps
-  * ogrp: `~/rtklib/build/convbin -r ogrp -v 3.03 goose_test.ogrp` 
+* move the result files to some dir 'evaluation', from where you can easily access the rtklib apps
+* ogrp: `~/rtklib/build/convbin -r ogrp -v 3.03 goose_test.ogrp` 
 <br />watch that files goose_test.obs, goose_test.nav exist
 
 ### Calculate position
 * Now from the goose_test.obs and SEPT0350.20N a position can be calculated:
   * inform about possible options: `rnx2rtkp --help`
-  * `rnx2rtkp SEPT0350.20N goose_test.obs -p 0 -sys C -t`
+  * `~/rtklib/build/rnx2rtkp SEPT0350.20N goose_test.obs -p 0 -sys C -t`
   * if no success, check the timestamps in both files, they must overlap
   * add traces by
 

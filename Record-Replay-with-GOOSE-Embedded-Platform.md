@@ -47,7 +47,7 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
 flexiband_uart.py``` to run the python script for handling the usb request from FX3.
 
 ### Open the Frontend GUI in notebook as:
- * Start the Frontend GUI in notebbok, go to the folder where flexiband GUI is saved e.g. ```...../frontend/build ``` and type ```./Frontend_GUI ``` (To open the GUI)
+ * Start the Frontend GUI in notebbok, go to the folder where the Frontend GUI is saved e.g. ```...../frontend/build ``` and type ```./Frontend_GUI ``` (To open the GUI)
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_09_frontend_detected.jpg)
  * Make sure that the GOOSE Frontend is detected as shown above.
 

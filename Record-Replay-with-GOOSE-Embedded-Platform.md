@@ -83,5 +83,5 @@ flexiband_uart.py``` to run the python script for handling the usb request from 
 
  * If you want to send the ogrp outupt to GOOSE GUI then add also ```--ogrp-output=1 ```
 
-### Turn off SBC safely type ``` shutdown -h now ```
+### Turn off SBC safely type ```shutdown -h now ```
   * To turn off the SBC from terminal and then turn off the power supply. (Don't turn off the power supply, while GOOSE is running)

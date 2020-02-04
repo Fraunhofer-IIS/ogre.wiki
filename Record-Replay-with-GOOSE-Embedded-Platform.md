@@ -73,7 +73,7 @@ flexiband_uart.py``` to run the python script for handling the usb request from 
  * For single band L1 replay, in the frontend GUI select variant ``` Replay I-1m (L1_E1abc_B1_G1)/1``` as shown:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_14_selc_rep_var.jpg)
 
- * Then in GUI, select 10pecify the already recorded file and then, press ``` run ``` or ```playback ```
+ * Then in GUI, specify the already recorded file and then press ``` run ``` or ```playback ```
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_15_selc_rep_conf.jpg)
 
  * FrontendGUI => Frequency differs from GNSS Metadata file and selected variant! Click ``` OK ```

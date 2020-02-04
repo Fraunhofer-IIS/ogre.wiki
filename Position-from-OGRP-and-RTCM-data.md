@@ -23,7 +23,7 @@
 <br />use the command options/parameters as necessary, e.g. more signals, see `ogre_console --help`
 
 * Stop applications after test time has passed
-  * Goose: stop application
+  * Goose: stop application by '^c'
   * Septentrio: click 'Stop Logging', watch sept_test1_0000.sbf exists, close the Logging mask
 * Convert output to Rinex V3.03:
   * Convert Septentrio output already within RxTools:

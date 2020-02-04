@@ -82,6 +82,7 @@ flexiband_uart.py``` to run the python script for handling the usb request from 
  * Type ```nice -n -20 taskset -c 1 ogre_console --gps-l1 --galileo-e1 --cold-start --log-ch-states ```
 
  * If you want to send the ogrp outupt to GOOSE GUI then add also ```--ogrp-output=1 ```
+ * After 27-30 secs the output of the receiver shoud contains 3D position fix based on the replayed file (if the recorded file contains atleast 4 satellites with elevation greater the 45 degrees and gaving Dilusion Of Precision (DOP) less than 2.5).
 
 ### Turn off SBC safely type ```shutdown -h now ```
   * To turn off the SBC from terminal and then turn off the power supply. (Don't turn off the power supply, while GOOSE is running)

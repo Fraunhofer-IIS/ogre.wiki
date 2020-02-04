@@ -1,14 +1,28 @@
 Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with Notebook (having USB3.0):
 
-Follow [[ Getting started with the GOOSE Embedded Platform Version3 ]] till the end
+### Follow [[ Getting started with the GOOSE Embedded Platform Version3 ]] till the end
 
-### Connect USB3.0 cable with notebook.
-* Here we use Dell Notebook having USB3.0 (Type C) interface, as shown:
+### Interface connections
+ * Connect USB3.0 and ethernet cables with GOOSE, as shown below: 
+  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_01_usb3_0_eth_connection.jpg)
 
-### Connect Ethernet cable from GOOSE with notebook.
+ * Here we use Dell Notebook having USB3.0 (Type C) interface, as shown:
+  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_02_after_connection.jpg)
 
-### Make static IP address for GOOSE and notebook.
- * In order to communicate between the two.
+### Make static IP address for notebook.
+ * In order to communicate between GOOSE and notebook both needs to have a static IP.
+ * Type ```ifconfig ``` to check the IP address and ethernet port as:
+  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_03_not_static_not_connected_notebook.jpg)
+ * ethernet port in above example is ``` enx00e04c3605c9 ``` and no IP is assigned
+
+ * Set IP to static for notebook, open file ``` sudo vim /etc/network/interfaces ``` and edit the file as shown:
+  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_04_static_ip_notebook.jpg)
+
+ * Type ``` sudo ifdown enx00e04c3605c9 ```
+ * Type ``` sudo ifup enx00e04c3605c9 ```
+
+ * Type ```ifconfig ``` to check if static IP is assigned for the port ``` enx00e04c3605c9 ```
+  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_05_static_ip_notebook_assigned.jpg)
 
 ### Run the python script
   * In GOOSE SBC root folder or any other place type ```

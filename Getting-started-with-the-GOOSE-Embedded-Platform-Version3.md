@@ -1,6 +1,6 @@
 This page explains a step wise procedure to setup the GOOSE embedded platform V3 for initial tests.
 
-**Note:** The same steps applies for GOOSE embedded platform V1 and V2 also, the only difference is the interface connections.   
+**Note:** The same steps apply for GOOSE embedded platform V1 and V2 also, the only difference is in the interface connections.   
 
 ### Components
 * GOOSE embedded platform **V3**
@@ -11,41 +11,41 @@ This page explains a step wise procedure to setup the GOOSE embedded platform V3
 ### Interfaces
 ![GOOSE_Embedded_V3_interfaces](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_02_interfaces.JPG)
 
-### Power supply connection.
+### Power supply connection
 * Take care of red dots
 ![GOOSE_Embedded_V3_power_conn](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_03_power_connector.jpg)
 
-### Serial control cable connection.
+### Serial control cable connection
 ![GOOSE_Embedded_V3_serial](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_04_ser_ctrl_ifc.jpg)
 
-### Connect other end of USB with Linux PC.
+### Connect other end of USB with Linux PC
 ![GOOSE_Embedded_V3_ser_ctrl](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_05_ser_ctrl_ifc_with_linux_PC.jpg)
 
-### Plug in Power supply.
+### Plug in Power supply
 ![GOOSE_Embedded_V3_power_supply](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_06_power_supply.jpg)
 
-### Connect Antenna.
+### Connect Antenna
 ![GOOSE_Embedded_V3_antenna](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_07_antenna.jpg)
 
-### Connect Ethernet cable.
+### Connect Ethernet cable
 ![GOOSE_Embedded_V3_ethernet](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_09_ethernet.jpg)
 
-### Serial connection with Linux PC.
+### Serial connection with Linux PC
 * Use the **picocom** command in Linux to connect with the serial control interface as:
 ``` 
 picocom -b 115200 /dev/ttyUSB0
 ```
 ![GOOSE_Embedded_picocom](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_10_picocom_command_linux_PC.jpg)
- * In this example port **ttyUSB0** is detected by the kernel. Here is a quick method to check which port detected by kernel. After plugging in USB cable, you just issue:
+ * In this example port **ttyUSB0** is detected by the kernel. Here is a quick method to check which port is detected by the kernel. After plugging in the USB cable, you just issue:
 ```
 dmesg | grep tty
 ```
-This will output the **tty** devices detected by kernel, in the order that they were detected and with a time stamp.
+This will output the **tty** devices detected by the kernel, in the order that they were detected and with a time stamp.
 
-### Turn ON the receiver.
+### Turn ON the receiver
 ![GOOSE_Embedded_power_on](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_V3_11_power_on.jpg)
 
-### Kernel booting.
+### Kernel booting
 * Kernel booting starts as:
 ![GOOSE_Embedded_booting_starts](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_13_booting_kernel_start.jpg)
 
@@ -53,7 +53,7 @@ This will output the **tty** devices detected by kernel, in the order that they 
 
 ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_14_booting_complete.jpg)
 
-### Login details.
+### Login details
 * goose login: **root**
 ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_15_login_user.jpg)
 * password: **root**
@@ -61,7 +61,7 @@ This will output the **tty** devices detected by kernel, in the order that they 
 * After logged in:
 ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_17_logged_in.jpg)
 
-### Initial tests to check if everything works fine.
+### Initial tests to check if everything works fine
 * Print the HW/SW version of the platform by typing:
 ```
 print_version
@@ -78,7 +78,7 @@ type ``` acquire_os --help``` for details
  * Acquisition results for GPS L1 with roof antenna, using the above command:
 ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_20_acquired_os_gps.jpg)
 
-### Safely shutdown the system.
+### Safely shutdown the system
 * type ``` shutdown -h now ``` as:
 
 ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_21_safely_shutdown.jpg)

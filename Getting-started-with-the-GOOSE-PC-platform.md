@@ -1,9 +1,14 @@
-**Supported Operating Systems:**
-
-* Ubuntu 16.04 LTS (Xenial Xerus) 64Bit
+A PC with Linux has to be set up in order to use GOOSE in a PC through the PCIe port. In order to set up the PC follow these steps:
 
 **Setup the GOOSE PC platform**
 
+1. Install supported Operating Systems: Ubuntu 16.04 LTS (Xenial Xerus) 64Bit
+    * Download latest LTS version of [[https://www.ubuntu.com/download/desktop|Ubuntu]]
+    * Flash the ISO into a USB. i.e. under Linux: ``` dd if=ubuntu.iso of=/dev/sdb ```
+    * Boot PC from USB drive and install Ubuntu.
+    * Upgrade Ubuntu installation: ``` sudo apt update && sudo apt dist-upgrade ``` 
+    * Installl SSH server and dependencies for GOOSE: ```sudo apt install python-numpy libjsoncpp1 libzmqpp3 openssh-server ``` 
+    * Install latest build_goose_ubuntu ```sudo dpkg -i goose-1.x.0-xx-xxx-Linux.deb```
 1. Unmount the GOOSE LNA board with antenna and disconnect the MMCX cable
 
 1. Replace the Single Board Computer (SBC) by the delivered riser card and connect the MMCX cable

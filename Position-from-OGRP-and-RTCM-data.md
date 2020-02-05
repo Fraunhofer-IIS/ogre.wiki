@@ -30,10 +30,10 @@
 * Notice that conversion of reference receiver output may be available in its SW already, other filenames might be generated
 
 ### Calculate position
-* Now from the `goose_test.obs` and `data.nav` a position can be calculated:
-  * inform about possible options: `rnx2rtkp --help`
-  * `~/rtklib/build/rnx2rtkp data.nav goose_test.obs -p 0 -sys G -t`
-  * if no success, check the timestamps in both files, they must overlap
-  * or add traces by option, see <br />`rnx2rtkp --help` <br />`-x level  debug trace level (0:off) [0]`
+Now from the `goose_test.obs` and `data.nav` a position can be calculated:
+* inform about possible options: `rnx2rtkp --help`
+* `~/rtklib/build/rnx2rtkp data.nav goose_test.obs -p 0 -sys G -t`
+* if no success, check the timestamps in both files, they must overlap
+* or add traces by option, see <br />`rnx2rtkp --help` <br />`-x level  debug trace level (0:off) [0]`
 
 

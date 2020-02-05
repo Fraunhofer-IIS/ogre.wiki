@@ -41,8 +41,8 @@
 ### Calculate position
 * Now from the `goose_test.obs` and `SEPT0350.20N` a position can be calculated:
   * inform about possible options: `rnx2rtkp --help`
-  * `~/rtklib/build/rnx2rtkp SEPT0350.20N goose_test.obs -p 0 -sys C -t`
+  * `~/rtklib/build/rnx2rtkp SEPT0350.20N goose_test.obs -p 0 -sys G -t`
   * if no success, check the timestamps in both files, they must overlap
-  * add traces by
+  * add traces by option, see <br />`rnx2rtkp --help` <br />`-x level  debug trace level (0:off) [0]`
 
 

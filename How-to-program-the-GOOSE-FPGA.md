@@ -23,7 +23,7 @@ The FPGA can be configured using the JTAG cable and the Xilinx impact software o
    1. If one unknown device shows up: ``` rightMouse -> CloseTarget``` 
    1. OtherDevice: ``` rightMouse -> OpenTarget``` 
    1. ``` Program Device``` , select device
-   1. Select Biststream file 
+   1. Select Biststream file ``` <filename.bit>``` 
    1. Click ``` Program``` 
    1. Reboot the system (i.e. ``` sudo reboot``` 
    1. Check with ``` lspci```  if the FPGA system is recognized; the following line should be there: ``` 03:00.0 Non-VGA unclassified device: Xilinx Corporation Device 7024``` . If not repeat from step 1.
@@ -65,7 +65,7 @@ _Note: On v1 HW the flash CANNOT be programmed!_
  1. close popup window
  1. go to the main window and click with the right mouse button on the small rectangle on top of the FPGA device ``` ("SPI/BPI?") ``` 
  1. select ``` Add SPI/BPI Flash...``` 
- 1. select ``` *.mcs```  file.
+ 1. select ``` <filename.mcs>```  file.
  1. a new popup windows open ``` Select attached BPI/SPI Flash ``` 
  1. choose from the cascade menu ``` "SPI PROM" => "N25Q256" => "4" => OK ``` 
  1. click again on the rectangle on top of the FPGA device (it should be green now); right mouse button then ``` "Program" => OK``` 
@@ -84,18 +84,18 @@ _Note: On v1 HW the flash CANNOT be programmed!_
  1. Select ``` mt25qu256-spi-x1_x2_x4 (Micron, 256, spi, x1_x2_x4)```                                                                                                                      
  1. Select ``` Ok```                                                                                                                                                                               
  1. "Do you want to program the configuration memory now?" -> ``` Ok ```                                                                                                                    
- 1. Select Configuration file ``` baseband...mcs```                                                                                                                               
+ 1. Select Configuration file ``` <filename.mcs>```                                                                                                                               
  1. ``` Ok``` 
  1. Reboot the GOOSE board                                                                                                                                                            
  1. Check the FPGA version with ``` print_hw_version``` 
 
 ### Flash program the FPGA using ```fhgpcie_fprog``` script.
- 1. Go do the directory where the ```_____file_baseband_____.mcs``` file is saved.
- 1. Type ```fhgpcie_fprog p _____file_baseband_____.mcs``` 
+ 1. Go do the directory where the ```<filename.mcs>``` file is saved.
+ 1. Type ```fhgpcie_fprog p <filename.mcs>``` 
  1. You should see the message ``` Flash and .mcs contents are the same!```  in the console.
  1. If it does not work the first time you will get this error:
  1. ``` Comparing two dumps - failed!``` 
- 1. Try again with ```fhgpcie_fprog p _____file_baseband_____.mcs```
+ 1. Try again with ```fhgpcie_fprog p <filename.mcs>```
  1. On second attempt you should see the message ``` Flash and .mcs contents are the same!```  in the console.
  1. After programming, type ```reboot```
 

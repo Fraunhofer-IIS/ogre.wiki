@@ -4,7 +4,7 @@ If you are running ogre_console with a GOOSE (whether embedded or not) you can u
 2) Start GooseGUI
 3) Set the right hostname and tcp port
 4) Click connect (and check if it says "Connected" otherwise your hostname or port is not correct or there are no tcp messages)
-5) Wait sometime, as it need a bit to display the measurements
+5) Wait, as it need a bit to display the measurements
 
 
 

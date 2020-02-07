@@ -65,6 +65,9 @@ type ``` acquire_os --help``` for details
  * Acquisition results for GPS L1 with roof antenna, using the above command:
    * ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_20_acquired_os_gps.jpg)
 
+### Receiver output using Graphical User Interface (GUI)
+ * If it is desired to see the PVT, sky plot and signal information via Graphical User Interface (GUI) follow the wiki page [[GooseGUI]]
+
 ### Safely shutdown the system
  * Type ``` shutdown -h now ``` as:
    * ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_21_safely_shutdown.jpg)

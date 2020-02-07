@@ -1,6 +1,6 @@
 If you are running ogre_console with a GOOSE (whether embedded or not) you can use GooseGUI to display the measurements.
-Make sure you start ogre_console with the tcp interface (--ogrp-output 1).
-1) Start ogre_console with the option you want (e.g. --gps-l1 --galileo-e1 --galileo-e5) & --ogrp-output 1
+
+1) Start ogre_console with the option you want (e.g. --gps-l1 --galileo-e1 --galileo-e5) & make sure you use the tcp interface (--ogrp-output 1)
 2) Start GooseGUI
 3) Set the right hostname and tcp port
 4) Click connect (and check if it says "Connected" otherwise your hostname or port is not correct or there are no tcp messages)

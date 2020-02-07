@@ -11,7 +11,7 @@ If you are running ogre_console with a GOOSE (whether embedded or not) you can u
 You can use the check boxes to hide or show the GPS, Galileo or Glonass C\N_0 measurements.
 Additionally you can adjust the Skyplot to hide or show the GPS, Galileo or Glonass satellties.
 The upper box shows:
-* the Status (3D/NO_FIX)
+* the status (3D/NO_FIX)
 * how much satellites are tracked
 * and the PVT solution
 

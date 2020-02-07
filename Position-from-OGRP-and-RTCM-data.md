@@ -1,7 +1,7 @@
 ## How to calculate a position taking observations from Goose and navigation data from Reference Receiver
 
 ### Overview:
-![GOOSE_with_rtk](https://github.com/Fraunhofer-IIS/ogre/blob/master/position_from_ogrp_with_rtklib/position_from_ogrp_rtcm.jpg)
+![GOOSE_with_rtk](https://github.com/Fraunhofer-IIS/ogre/blob/master/position_from_ogrp_with_rtklib/position_from_rtcm_ogrp.jpg)
 
 ### RTKLIB
 * check out RTKLIB according to chapter 'Build RTKLIB with OGRP support on SBC', 

@@ -27,22 +27,18 @@
 
 ### Analyse the results
  * Prompt replica
-![prompt](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/prompt.png)
+
    * Similarly, early and late replicas can also by analysed.
 
  * Energy of Early, Prompt and Late replicas
-![energy_epl](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/energy_epl.png)
 
  * Code and Carrier doppler
-![energy_epl](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/code_doppler.png)
-![energy_epl](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/carrier_doppler.png)
 
  * Histogram of Early, Prompt and Late (Distribution)
-![hist_early](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/histogram-early.png)
 
-![hist_prompt](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/histogram-prompt.png)
+ * Histogram of Prompt
 
-![hist_late](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/histogram-late.png)
+ * Histogram of Late
 
  * Above result shows stable tracking, energy of prompt is high and energy of early is equal to that of late. The distribution of correlation values are Gaussian. 
 

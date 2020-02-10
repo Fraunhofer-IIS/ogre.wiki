@@ -26,19 +26,25 @@
  * Analyze each channel (satellite) by plotting ```Early``` ```Prompt``` ```Late``` replicas and their corresponding ```histogram``` i.e. ```./plot_iq.py 20200206_111705_channel_1.ogrp```
 
 ### Analyse the results
+ * Early replica
+![early](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/early.png)
  * Prompt replica
-
-   * Similarly, early and late replicas can also by analysed.
+![prompt](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/prompt.png)
+ * Late replica
+![late](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/late.png)
 
  * Energy of Early, Prompt and Late replicas
+![energy_epl](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/energy_epl.png)
 
- * Code and Carrier doppler
+ * Code and Carrier Doppler
+![code_doppler](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/code_doppler.png)
+![carrier_doppler](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/carrier_doppler.png)
 
- * Histogram of Early, Prompt and Late (Distribution)
-
+ * Histogram of Early
+![histogram_early](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/histogram-early.png)
  * Histogram of Prompt
-
+![histogram_prompt](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/histogram-prompt.png)
  * Histogram of Late
-
+![histogram_late](https://github.com/Fraunhofer-IIS/ogre/blob/master/analyse_I_D_values_with_GOOSE_pics/histogram-late.png)
  * Above result shows stable tracking, energy of prompt is high and energy of early is equal to that of late. The distribution of correlation values are Gaussian. 
 

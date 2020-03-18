@@ -1,7 +1,21 @@
-1. Build RTKLIB with OGRP support:
+### Build RTKLIB with OGRP support:
 
- https://github.com/Fraunhofer-IIS/ogre/wiki/Build-RTKLIB-with-OGRP-support-on-SBC
-1. Save the following configuration file and adapt the NTRIP settings:
+* Checkout RTKLIB
+ ```
+cd
+git clone https://github.com/Fraunhofer-IIS/RTKLIB.git
+cd RTKLIB
+git checkout rtklib_2.4.3
+ ```
+* Build and install RTKLIB
+ ```
+mkdir build
+cd build
+cmake ..
+make
+make install
+ ```
+### Save the following configuration file and adapt the NTRIP settings:
 
  ```
 # NTRIP client address and protocol
@@ -128,5 +142,5 @@ misc-fswapmargin   =30             # (s)
  ```
 1. Start `ogre_console --gnss-gps --ogrp-output=1`
 1. Start `rtkrcv -o ntrip.conf`
- - Type `start`
+1. Type `start`
 1. RTK position is available at TCP port 9000

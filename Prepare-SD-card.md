@@ -11,7 +11,7 @@
    * https://github.com/Fraunhofer-IIS/ogre/releases
 * Unpack rootfs and copy to SD-card
    * ``` sudo mount /dev/sdb1 /mnt/  ```
-   * ``` sudo tar -xvf ubuntu_14.04_arm_fhg_$(VERSION).tar.gz  ```
+   * ``` sudo tar -xvf ubuntu_16.04_arm_fhg_$(VERSION).tar.gz  ```
    * ``` sudo rsync -aHP ./rootfs/ /mnt/  ```
    * ``` sync  ```
    * ``` sudo umount /mnt  ```

@@ -55,6 +55,12 @@ This page explains a step wise procedure to setup the GOOSE embedded platform V3
    * ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_17_logged_in.jpg)
 
 ### Initial tests to check if everything works fine
+ * Enable the antenna power, if the antenna requires. The output is 4.5V DC, max. 80 -100 mA. It is disabled by default. Over-current is indicated by the LED on the front-end board (V603). To enable the power type:
+ ``` antenna_power_on ```
+
+* Disable the antenna power, if the antenna is already connected with power or does not require power. To disable the antenna power type:
+``` antenna_power_off ```
+
  * Print the HW/SW version of the platform by typing: ``` print_version ```
    * ![GOOSE_Embedded_booting_complete](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_18_print_version.jpg)
 

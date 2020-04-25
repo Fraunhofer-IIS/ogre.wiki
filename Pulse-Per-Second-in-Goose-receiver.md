@@ -1,6 +1,6 @@
 1PPS - Pulse Per Second at measurement interrupt to synchronize the IMU with Goose receiver
 Pulse Per Second at measurement interrupt to synchronize the IMU with Goose receiver
-Pulse per second is an electrical signal that has a width of less than one second and a sharply rising or abruptly falling edge that accurately repeats once per second.
+Pulse per second is an electrical signal that has a width of less than one second and a sharply rising or abruptly falling edge that accurately repeats once per second. GOOSE has a PPS output with duty cycle of 50%
 There are two measures of the signal: one is the signal accuracy and the other is its precision.
 1. Accuracy is how close the signal edge is to the actual UTC 
 2. The second measurement is the precision, which is how much the PPS signal edge changes from one second to the other.
@@ -8,12 +8,15 @@ The below pictures describes, how to test the pulse per second output.
 The Goose GCBB board has X1002 GPIO'S Pin which can be used for external input/output by the user
 * Run the ogre_console program 
 * Use the oscilloscope with passive probe cable (10:1 300MHz) with a ground lead cable 
-* Use the probe and connect it with pin4 in GCBB board, shown in the picture below:
-![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/PPS_GPIO.jpg )
-* The 1Hz waves can be seen on the oscilloscope screen
-![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/PPS.png)
+* Use the probe and connect it with PPS output, shown in the picture below:
+![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/goose_pps_connection.png)
+* The 1Hz wave with 50 % duty cycle can be seen on the oscilloscope screen, below is the picture saved from oscilloscope.
+![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/pps_goose_only_green.png)
 
-The above picture demonstrates that there is a synchronization between the pseudoranges and the pulse every 1 sec. 
-Even if we increase the measurement rate from 1 to 8(Hz) the output pulse is 1Hz at every pseudorange.
+This pulse can be outputted to the external IMU to synchronize it with the goose receiver.
 
-This pulse can be outputted to the external IMU to synchronize it with the goose receiver. 
+# Test setup and PPS comparison with ublox M8T:
+ublox GPS based PPS is set with 50% duty cycle and connected with oscilloscope (magenta probe and magenta plot), GOOSE PPS output is also connected with oscilloscope probe (green probe and green plot) as shown below:
+![goose_ublox_pps_test](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/goose_ublox_pps_test_1.png)
+* The 1Hz waves with 50 % duty cycle can be seen on the oscilloscope screen, below is the picture saved from oscilloscope.
+![ goose_ublox_pps_test ](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/pps_goose_green_ublox_magenta.png)

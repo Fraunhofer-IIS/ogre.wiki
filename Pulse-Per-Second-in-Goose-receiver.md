@@ -6,7 +6,8 @@ There are two measures of the signal: one is the signal accuracy and the other i
 2. The second measurement is the precision, which is how much the PPS signal edge changes from one second to the other.
 The below pictures describes, how to test the pulse per second output.
 The Goose GCBB board has X1002 GPIO'S Pin which can be used for external input/output by the user
-* Run the ogre_console program 
+* Connect the power supply, antenna cable and turn on the receiver.
+* Run the ogre_console program with gps as ``` ogre_console --gps-l1 --cold-start ```
 * Use the oscilloscope with passive probe cable (10:1 300MHz) with a ground lead cable 
 * Use the probe and connect it with PPS output, shown in the picture below:
 ![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/goose_pps_connection.png)

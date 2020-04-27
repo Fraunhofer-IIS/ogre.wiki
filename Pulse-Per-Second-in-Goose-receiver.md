@@ -8,8 +8,9 @@ The below pictures describes, how to test the pulse per second output.
 The Goose GCBB board has X1002 GPIO'S Pin which can be used for external input/output by the user
 * Connect the power supply, antenna cable and turn on the receiver.
 * Run the ogre_console program with gps as ``` ogre_console --gps-l1 --cold-start ```
-* Use the oscilloscope with passive probe cable (10:1 300MHz) with a ground lead cable 
-* Use the probe and connect it with PPS output, shown in the picture below:
+* Use the oscilloscope  probe and connect it with PPS output.
+  * Use the oscilloscope with passive probe cable (10:1 300MHz) with a ground lead cable, as shown in the picture below:
+
 ![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/goose_pps_connection.png)
 * The 1Hz wave with 50 % duty cycle can be seen on the oscilloscope screen, below is the picture saved from oscilloscope.
 ![X1002 GPIO's ](https://github.com/Fraunhofer-IIS/ogre/blob/master/pps_test/pps_goose_only_green.png)

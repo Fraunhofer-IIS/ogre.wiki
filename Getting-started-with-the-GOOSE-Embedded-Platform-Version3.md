@@ -32,6 +32,7 @@ This page explains a step wise procedure to setup the GOOSE embedded platform V3
 
 ### Serial connection with Linux PC
 * Use the **picocom** command in Linux to connect with the serial control interface as: ``` picocom -b 115200 /dev/ttyUSB0 ```
+
   ![GOOSE_Embedded_picocom](https://github.com/Fraunhofer-IIS/ogre/blob/master/getting_started_embedded_platform_pics/getting_started_embedded_10_picocom_command_linux_PC.jpg)
    * In this example port **ttyUSB0** is detected by the kernel. Here is a quick method to check which port is detected by the kernel. After plugging in the USB cable, you just issue: ``` dmesg | grep tty ```. This will output the **tty** devices detected by the kernel, in the order that they were detected and with a time stamp.
 

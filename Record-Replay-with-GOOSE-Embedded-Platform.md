@@ -9,6 +9,16 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
  * Here we use Dell Notebook having USB3.0 (Type C) interface, as shown:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_02_after_connection.jpg)
 
+### Check static IP address for GOOSE
+ * Type ```ifconfig ``` in recording notebook terminal where GOOSE is connected via serial control interface. Check the static IP assigned to the GOOSE. Here, e.g. the IP for the port ```eth1``` is shown:
+  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_07_static_ip_assigned_GOOSE.jpg)
+
+ * If the IP is still not assigned type:
+   * ``` ifdown eth1```
+   * ``` ifup eth1```
+   * Check the ```ifconfig ``` again
+ * NOTE: The current OS in GOOSE is having AVAHI (zero network configuration) and it gets automatic a static IP which is fixed for that specific GOOSE. Normally it looks like 169.254.XXX.XX. Here, in the above picture it is with old rootfs of GOOSE that is why the IP looks different.
+
 ### Make static IP address for notebook
  * In order to communicate between GOOSE and notebook both need to have a static IP.
 <br />One method possible to do this is shown here:
@@ -26,18 +36,7 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_05_static_ip_notebook_assigned.jpg)
  * If the IP is still not assigned, reboot the notebook and check the ```ifconfig ```
 
-### Make static IP address for GOOSE
- * Set IP to static for GOOSE: open file ``` sudo vim /etc/network/interfaces ``` and edit the file as shown:
-  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_06_set_static_ip_GOOSE.jpg)
- * ethernet port in above example is ```eth1```
-
- * Type ``` sudo ifdown eth1```
- * Type ``` sudo ifup eth1```
-
- * Type ```ifconfig ``` to check if static IP is assigned for the port ```eth1```
-  ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_07_static_ip_assigned_GOOSE.jpg)
-
- * If the IP is still not assigned, reboot the notebook and check the ```ifconfig ```
+ * NOTE: As GOOSE normally gets static IP like 169.254.XXX.XX. The static IP in recording notebook should also be assigned like 169.254.XXX.XX. Here, in the above picture it is with old roots of GOOSE that is why the IP looks different.
 
 ### Connect to GOOSE from notebook via IP
  *  Type ``` ssh root@192.168.178.4 ```, password is ``` root``` 

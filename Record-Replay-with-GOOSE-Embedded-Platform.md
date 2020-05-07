@@ -44,7 +44,7 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
 
 ### Run the python script
   * In GOOSE SBC root folder or any other place type ```
-flexiband_uart.py``` to run the python script for handling the usb request from FX3.
+flexiband_uart.py &``` to run the python script for handling the usb request from FX3.
 
 ### Open the FrontendGUI on the notebook
  * To start the FrontendGUI on the notebook, type ```FrontendGUI ``` 

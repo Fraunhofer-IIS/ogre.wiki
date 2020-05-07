@@ -1,6 +1,6 @@
 Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with Notebook (having USB3.0):
 
-### Follow [[ Getting started with the GOOSE Embedded Platform Version3 ]] till the end
+### Follow the page [[ Getting started with the GOOSE Embedded Platform Version3 ]] till [check if everything works fine](https://github.com/Fraunhofer-IIS/ogre/wiki/Getting-started-with-the-GOOSE-Embedded-Platform-Version3#initial-tests-to-check-if-everything-works-fine)
 
 ### Interface connections
  * Connect USB3.0 and ethernet cables with GOOSE, as shown below: 

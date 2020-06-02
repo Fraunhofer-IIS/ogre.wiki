@@ -57,10 +57,11 @@ flexiband_uart.py &``` to run the python script for handling the usb request fro
 
  * For single band L1 recording, in the FrontendGUI select variant ``` GOOSE_L1 ``` as shown:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_10_selc_rec_variant.jpg)
- * Select the correct configurations: enter the path, file name and time for recording, enable AGC, and then press record to start recording as shown with red arrows in the picture below
+ * Select the correct configurations: enter the path, file name and time for recording, enable AGC, and then press record to start recording as shown with red arrows in the picture below:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_11_selc_rec_conf.jpg)
 
- * It is always better to analyse the histogram and spectrum before starting the recording to check if everything is working fine. 
+ * While recording, there should be no Errors and no Pack.Lost shown in the GUI above.
+ * It is always better to analyze the histogram and spectrum before starting the recording to check if everything is working fine. 
  * L1 frequency spectrum
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_13_rec_L1_spectrum.jpg)
  * In the above picture we see the tone at ``` -9.58MHz``` which is the L1 Intermediate Frequency (IF) in the GOOSE frontend. It shows antenna is connected and the setup works as expected.
@@ -77,6 +78,7 @@ flexiband_uart.py &``` to run the python script for handling the usb request fro
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_15_selc_rep_conf.jpg)
 
  * FrontendGUI => Frequency differs from GNSS Metadata file and selected variant! Click ``` OK ```
+ * While replay, there should be no Errors and no Pack.Lost shown in the GUI above.
 
 ### Run the receiver program
  * Type ```nice -n -20 taskset -c 1 ogre_console --gps-l1 --galileo-e1 --cold-start --log-ch-states ```

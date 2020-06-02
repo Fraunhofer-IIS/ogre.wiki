@@ -17,7 +17,7 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
    * ``` ifdown eth1```
    * ``` ifup eth1```
    * Check the ```ifconfig ``` again
- * NOTE: The current OS in GOOSE is having AVAHI (zero network configuration) and it gets automatic a static IP which is fixed for that specific GOOSE. Normally it looks like 169.254.XXX.XX. Here, in the above picture it is with old rootfs of GOOSE that is why the IP looks different.
+ * NOTE: The current OS in GOOSE is having AVAHI (zero network configuration) and it gets automatic a static IP which is fixed for that specific GOOSE. Normally it looks like 169.254.XXX.YY. Here, in the above picture it is with old rootfs of GOOSE that is why the IP looks different.
 
 ### Make static IP address for notebook
  * In order to communicate between GOOSE and notebook both need to have a static IP.
@@ -29,7 +29,7 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
  * Set IP to static for notebook: open file ``` sudo vim /etc/network/interfaces ``` and add the lowest 4 lines as shown below:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_04_static_ip_notebook.jpg)
 
- * NOTE: As GOOSE normally gets static IP like 169.254.XXX.XX. The static IP in recording notebook should also be assigned like 169.254.XXX.XX. Here, in the above picture it is with old roots of GOOSE that is why the IP looks different.
+ * NOTE: As GOOSE normally gets static IP like 169.254.XXX.XX. The static IP in recording notebook should also be assigned like 169.254.XXX.YY. Assign different IP for recording notebook e.g. 169.254.XXX.YY+1. Here, in the above picture it is with old roots of GOOSE that is why the IP looks different.
 
  * Type ``` sudo ifdown enx00e04c3605c9 ```
  * Type ``` sudo ifup enx00e04c3605c9 ```

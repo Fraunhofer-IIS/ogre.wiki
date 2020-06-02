@@ -29,14 +29,14 @@ Step wise procedure to set up GOOSE embedded platform V3 for Record-Replay with 
  * Set IP to static for notebook: open file ``` sudo vim /etc/network/interfaces ``` and add the lowest 4 lines as shown below:
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_04_static_ip_notebook.jpg)
 
+ * NOTE: As GOOSE normally gets static IP like 169.254.XXX.XX. The static IP in recording notebook should also be assigned like 169.254.XXX.XX. Here, in the above picture it is with old roots of GOOSE that is why the IP looks different.
+
  * Type ``` sudo ifdown enx00e04c3605c9 ```
  * Type ``` sudo ifup enx00e04c3605c9 ```
 
  * Type ```ifconfig ``` to check if static IP is assigned for the port ``` enx00e04c3605c9 ```
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_05_static_ip_notebook_assigned.jpg)
  * If the IP is still not assigned, reboot the notebook and check the ```ifconfig ```
-
- * NOTE: As GOOSE normally gets static IP like 169.254.XXX.XX. The static IP in recording notebook should also be assigned like 169.254.XXX.XX. Here, in the above picture it is with old roots of GOOSE that is why the IP looks different.
 
 ### Connect to GOOSE from notebook via IP
  *  Type ``` ssh root@192.168.178.4 ```, password is ``` root``` 

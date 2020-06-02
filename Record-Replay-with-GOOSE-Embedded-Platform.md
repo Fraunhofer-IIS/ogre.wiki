@@ -77,7 +77,6 @@ flexiband_uart.py &``` to run the python script for handling the usb request fro
  * Then in the FrontendGUI, specify the already recorded file and then press ``` Run ``` or ```Playback ```
   ![GOOSE_Embedded_V3_components](https://github.com/Fraunhofer-IIS/ogre/blob/master/record_replay_with_GOOSE_V3_embedded_platform_pics/rec_rep_15_selc_rep_conf.jpg)
 
- * FrontendGUI => Frequency differs from GNSS Metadata file and selected variant! Click ``` OK ```
  * While replay, there should be no Errors and no Pack.Lost shown in the GUI above.
 
 ### Run the receiver program

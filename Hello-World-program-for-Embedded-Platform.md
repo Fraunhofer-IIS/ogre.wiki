@@ -32,7 +32,9 @@ make
 
 * install qemu-arm-static (debian package qemu-user-static) and schroot (debian package schroot):
 
- `sudo apt-get install qemu-arm-static schroot`
+ `sudo apt-get install qemu-arm-static schroot` (Ubuntu 14.04) or
+ `sudo apt-get install qemu-user-static schroot` (Ubuntu >= 16.04)
+
 * download the latest version of Ubuntu image
 
  https://github.com/Fraunhofer-IIS/ogre/releases
@@ -42,14 +44,16 @@ make
 * unpack the Ubuntu image:
 
  `tar -xvf ubuntu_14.04_arm_fhg_$(VERSION).tar.gz`
-* create a entry in /etc/schroot/schroot.conf (/PATH/TO/ROOTFS/DIRECTORY and USERNAME have to be changed)
+* create a entry in /etc/schroot/schroot.conf (/PATH/TO/ROOTFS/DIRECTORY and USER_* have to be changed)
 
  ```
 [ubuntu-arm]
 type=directory
 directory=/PATH/TO/ROOTFS/DIRECTORY
-users=USERNAME
+users=USER_1,USER_2,USER_3
  ```
+Please check that users USER_* have the correct rights to access the directory specified.
+
 * change to build environment
 
  `schroot -c ubuntu-arm`
